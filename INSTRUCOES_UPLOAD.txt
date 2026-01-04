@@ -1,0 +1,159 @@
+==========================================================
+INSTRUÇÕES PARA UPLOAD DO SITE EMITEMAX NA HOSTINGER
+==========================================================
+
+ARQUIVO: emitemax-hostinger.zip (2.3 MB)
+
+---------------------------------------------------------
+PASSO A PASSO:
+---------------------------------------------------------
+
+1. FAZER LOGIN NA HOSTINGER
+   - Acesse: https://www.hostinger.com.br
+   - Entre com suas credenciais
+
+2. ACESSAR O GERENCIADOR DE ARQUIVOS
+   - Vá em "Hospedagem" no menu lateral
+   - Clique em "Gerenciador de arquivos"
+
+3. PREPARAR O DIRETÓRIO
+   - Navegue até: public_html
+   - IMPORTANTE: Delete TODOS os arquivos antigos dentro de public_html
+   - Mantenha apenas: public_html vazio
+
+4. FAZER UPLOAD DO ZIP
+   - Clique no botão "Upload" (canto superior direito)
+   - Selecione o arquivo: emitemax-hostinger.zip
+   - Aguarde o upload completar (2.3 MB)
+
+5. EXTRAIR OS ARQUIVOS
+   - Clique com botão direito no arquivo emitemax-hostinger.zip
+   - Selecione "Extrair"
+   - Escolha "Extrair para diretório atual"
+   - Aguarde a extração completar
+
+6. LIMPAR ARQUIVO ZIP
+   - Delete o arquivo emitemax-hostinger.zip do servidor
+   - Ele não é mais necessário
+
+7. VERIFICAR ESTRUTURA
+   Após extração, a estrutura deve estar assim:
+   
+   public_html/
+   ├── index.html
+   ├── send-email.php ⭐ NOVO ARQUIVO
+   ├── .htaccess
+   ├── _next/
+   ├── recursos/
+   ├── precos/
+   ├── contato/
+   ├── sobre/
+   ├── cadastro/
+   ├── termos/
+   ├── privacidade/
+   └── ... (outros arquivos)
+
+8. CONFIGURAR PERMISSÕES DO PHP
+   - Clique com botão direito em: send-email.php
+   - Selecione "Permissões"
+   - Configure para: 644 (rw-r--r--)
+   
+9. TESTAR O SITE
+   - Acesse: https://emitemax.com.br
+   - Teste todas as páginas:
+     ✓ Home (/)
+     ✓ Recursos (/recursos) - Nova página com conteúdo
+     ✓ Preços (/precos) - Verificar R$ 2,00 no plano avulso
+     ✓ Contato (/contato) - SEM seção "Dúvidas Frequentes"
+     ✓ Sobre (/sobre)
+     ✓ Cadastro (/cadastro)
+
+10. TESTAR FORMULÁRIO DE CONTATO ⭐ IMPORTANTE
+    - Acesse: https://emitemax.com.br/contato
+    - Preencha o formulário de teste
+    - Clique em "Enviar Mensagem"
+    - Verifique se recebe em: contato@emitemax.com.br
+    
+    OBSERVAÇÕES DO FORMULÁRIO:
+    - Emails são enviados via PHP usando função mail()
+    - O email de destino é: contato@emitemax.com.br
+    - O email de remetente será: noreply@emitemax.com.br
+    - Reply-To será o email que o usuário preencheu no formulário
+
+---------------------------------------------------------
+RECURSOS DO .HTACCESS:
+---------------------------------------------------------
+✓ Redirecionamento automático para HTTPS
+✓ Remoção de www (força emitemax.com.br ao invés de www.emitemax.com.br)
+✓ Cache de imagens por 1 ano
+✓ Cache de CSS/JS por 1 mês
+✓ Compressão Gzip para arquivos texto
+✓ Página 404 personalizada
+✓ Proteção de arquivos sensíveis
+
+---------------------------------------------------------
+MUDANÇAS NESTA VERSÃO:
+---------------------------------------------------------
+✅ Página Recursos agora tem conteúdo (8 features)
+✅ Preço do plano avulso corrigido para R$ 2,00
+✅ Seção "Dúvidas Frequentes" removida da página de contato
+✅ Formulário de contato FUNCIONAL com envio de email
+✅ Script PHP (send-email.php) para processar emails
+✅ Validação de formulário com mensagens de erro
+✅ Emails formatados em HTML com design profissional
+
+---------------------------------------------------------
+SOLUÇÃO DE PROBLEMAS:
+---------------------------------------------------------
+
+PROBLEMA: CSS/JS não carregam (erros 404)
+SOLUÇÃO: Verifique se os arquivos foram extraídos na raiz de public_html,
+         não em uma subpasta. A estrutura _next/ deve estar 
+         diretamente em public_html/_next/
+
+PROBLEMA: Formulário não envia email
+SOLUÇÃO: 
+  1. Verifique se send-email.php existe em public_html/
+  2. Confirme permissões 644 no arquivo PHP
+  3. Verifique se a função mail() está habilitada no servidor
+  4. Teste acessando: https://emitemax.com.br/send-email.php
+     (deve retornar erro JSON de método não permitido - isso é normal)
+  5. Verifique spam/lixeira do email contato@emitemax.com.br
+  6. Entre em contato com suporte Hostinger para verificar logs PHP
+
+PROBLEMA: Páginas não carregam ou erro 500
+SOLUÇÃO: Verifique se o arquivo .htaccess está presente.
+         Se necessário, desative temporariamente renomeando para
+         .htaccess.backup e teste novamente.
+
+PROBLEMA: Site mostra conteúdo antigo
+SOLUÇÃO: Limpe o cache do navegador (Ctrl + Shift + Delete)
+         ou abra em modo anônimo/privado.
+
+PROBLEMA: Email não chega em contato@emitemax.com.br
+SOLUÇÃO:
+  1. Verifique pasta de spam
+  2. Confirme que o email contato@emitemax.com.br está ativo
+  3. Teste enviar email manualmente para esse endereço
+  4. Verifique logs de email no painel Hostinger
+  5. Pode levar alguns minutos para o email chegar
+
+---------------------------------------------------------
+SUPORTE TÉCNICO:
+---------------------------------------------------------
+Se precisar de ajuda, verifique:
+- Logs de erro PHP no painel Hostinger
+- Console do navegador (F12) para erros JavaScript
+- Verifique se mod_rewrite está habilitado no Apache
+- Entre em contato com suporte Hostinger se problemas persistirem
+
+---------------------------------------------------------
+ARQUIVOS IMPORTANTES:
+---------------------------------------------------------
+- send-email.php: Processa envio de emails do formulário
+- .htaccess: Configurações do servidor Apache
+- index.html: Página inicial
+- _next/: Arquivos JavaScript e CSS do Next.js
+
+Data de criação: 01/01/2026
+Versão do site: 2.0 (com formulário funcional)
