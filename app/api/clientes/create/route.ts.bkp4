@@ -1,0 +1,150 @@
+import { NextRequest, NextResponse } from 'next/server'
+import pool from '@/lib/db'
+import bcrypt from 'bcryptjs'
+
+export async function POST(request: NextRequest) {
+  const client = await pool.connect()
+  
+  try {
+    const body = await request.json()
+    
+    const {
+      cnpj,
+      razaoSocial,
+      nomeFantasia,
+      email,
+      telefone,
+      nomeResponsavel,
+      senha,
+      endereco,
+    } = body
+
+    // Validações básicas
+    if (!cnpj || !razaoSocial || !email || !nomeResponsavel || !username || !senha) {
+      return NextResponse.json(
+        { error: 'Dados obrigatórios faltando' },
+        { status: 400 }
+      )
+    }
+
+    // Verificar se CNPJ já existe
+    const checkCnpj = await client.query(
+      'SELECT cliente_id FROM clientes WHERE cnpj = $1',
+      [cnpj.replace(/\D/g, '')]
+    )
+
+    if (checkCnpj.rows.length > 0) {
+      return NextResponse.json(
+        { error: 'CNPJ já cadastrado' },
+        { status: 409 }
+      )
+    }
+
+    // Verificar se email já existe
+    const checkEmail = await client.query(
+      'SELECT cliente_id FROM clientes WHERE email_contato = $1',
+      [email]
+    )
+
+    if (checkEmail.rows.length > 0) {
+      return NextResponse.json(
+        { error: 'Email já cadastrado' },
+        { status: 409 }
+      )
+    }
+
+    // Hash da senha (simples para começar - em produção usar bcrypt)
+    const senhaHash = crypto.createHash('sha256').update(senha).digest('hex')
+
+    // Inserir cliente
+    const insertQuery = `
+      INSERT INTO clientes (
+        cnpj,
+        razao_social,
+        nome_fantasia,
+        email_contato,
+        telefone_contato,
+        logradouro,
+        numero,
+        complemento,
+        bairro,
+        cep,
+        codigo_municipio,
+        nome_municipio,
+        uf,
+        ativo,
+        data_cadastro,
+        data_atualizacao,
+        ambiente,
+        regime_tributario_id
+      ) VALUES (
+        $1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14, NOW(), NOW(), 1, 1
+      ) RETURNING cliente_id, cnpj, razao_social, nome_fantasia, email_contato
+    `
+
+    const values = [
+      cnpj.replace(/\D/g, ''),
+      razaoSocial,
+      nomeFantasia || null,
+      email,
+      telefone?.replace(/\D/g, '') || null,
+      endereco?.logradouro || null,
+      endereco?.numero || null,
+      endereco?.complemento || null,
+      endereco?.bairro || null,
+      endereco?.cep?.replace(/\D/g, '') || null,
+      endereco?.codigoMunicipio || null,
+      endereco?.nomeMunicipio || null,
+      endereco?.uf || null,
+      true, // ativo
+    ]
+
+    const result = await client.query(insertQuery, values)
+    const clienteData = result.rows[0]
+
+    // Criar usuário vinculado ao cliente (tabela users)
+    // NOTA: A senha está sendo hasheada com SHA256 simples
+    // Em produção, use bcrypt ou similar
+    await client.query(`
+      INSERT INTO users (
+        username,
+        email,
+        password_hash,
+        _is_active,
+        created_at,
+        updated_at
+      ) VALUES (
+        $1, $2, $3, true, NOW(), NOW()
+      )
+    `, [email, email, senhaHash])
+
+    console.log('=== CLIENTE CADASTRADO COM SUCESSO ===')
+    console.log(`Cliente ID: ${clienteData.cliente_id}`)
+    console.log(`CNPJ: ${clienteData.cnpj}`)
+    console.log(`Razão Social: ${clienteData.razao_social}`)
+    console.log(`Email: ${clienteData.email_contato}`)
+    console.log(`Responsável: ${nomeResponsavel}`)
+    console.log('=======================================')
+
+    return NextResponse.json({
+      success: true,
+      message: 'Cliente cadastrado com sucesso',
+      clienteId: clienteData.cliente_id,
+      cnpj: clienteData.cnpj,
+      razaoSocial: clienteData.razao_social,
+      email: clienteData.email_contato,
+    })
+
+  } catch (error: any) {
+    console.error('❌ Erro ao cadastrar cliente:', error)
+    return NextResponse.json(
+      { 
+        error: 'Erro ao cadastrar cliente',
+        details: error.message 
+      },
+      { status: 500 }
+    )
+  } finally {
+    client.release()
+  }
+}

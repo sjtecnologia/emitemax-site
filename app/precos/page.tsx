@@ -1,12 +1,17 @@
 'use client'
 
+import { useState } from 'react'
 import { Check } from 'lucide-react'
 import Link from 'next/link'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
+import PaymentModal from '@/components/PaymentModal'
+import type { PlanoInfo } from '@/types/payment'
 
-const planos = [
+const planos: PlanoInfo[] = [
   {
+    id: 'plano-basico',
+    mercadopagoId: '115c4045b64e4ab2babd3484200829a2',
     nome: 'Pacote Básico',
     preco: 60,
     periodo: 'mês',
@@ -25,6 +30,8 @@ const planos = [
     popular: false,
   },
   {
+    id: 'plano-intermediario',
+    mercadopagoId: 'efe91d3117d5469eae8785352b20bb8f',
     nome: 'Pacote Intermediário',
     preco: 70,
     periodo: 'mês',
@@ -43,6 +50,8 @@ const planos = [
     popular: false,
   },
   {
+    id: 'plano-profissional',
+    mercadopagoId: '8abddc26257b4eb7b9ea3c899d9fe71c',
     nome: 'Pacote Profissional',
     preco: 80,
     periodo: 'mês',
@@ -61,6 +70,8 @@ const planos = [
     popular: true,
   },
   {
+    id: 'plano-empresarial',
+    mercadopagoId: '9b48fceb1f7c40b1b41f664d0544bb27',
     nome: 'Pacote Empresarial',
     preco: 140,
     periodo: 'mês',
@@ -79,6 +90,8 @@ const planos = [
     popular: false,
   },
   {
+    id: 'plano-ilimitado',
+    mercadopagoId: '92a3a3184d8b4469abcef3f82aa392e5',
     nome: 'Pacote Ilimitado',
     preco: 300,
     periodo: 'mês',
@@ -99,6 +112,14 @@ const planos = [
 ]
 
 export default function Precos() {
+  const [isCheckoutOpen, setIsCheckoutOpen] = useState(false)
+  const [selectedPlano, setSelectedPlano] = useState<PlanoInfo | null>(null)
+
+  const handleAssinaturaClick = (plano: PlanoInfo) => {
+    setSelectedPlano(plano)
+    setIsCheckoutOpen(true)
+  }
+
   return (
     <div className="min-h-screen bg-gray-50">
       <Header />
@@ -149,16 +170,16 @@ export default function Precos() {
                   ))}
                 </ul>
 
-                <Link
-                  href="/cadastro"
+                <button
+                  onClick={() => handleAssinaturaClick(plano)}
                   className={`block w-full text-center py-3 rounded-lg font-semibold transition ${
                     plano.popular
                       ? 'bg-blue-600 text-white hover:bg-blue-700'
                       : 'bg-gray-100 text-gray-900 hover:bg-gray-200'
                   }`}
                 >
-                  Começar Agora
-                </Link>
+                  Assinar Agora
+                </button>
               </div>
             ))}
           </div>
@@ -220,6 +241,15 @@ export default function Precos() {
           </div>
         </div>
       </div>
+
+      {/* Payment Modal */}
+      {selectedPlano && (
+        <PaymentModal
+          isOpen={isCheckoutOpen}
+          onClose={() => setIsCheckoutOpen(false)}
+          plano={selectedPlano}
+        />
+      )}
 
       <Footer />
     </div>

@@ -1,0 +1,36 @@
+  // Validação de campos obrigatórios por step
+  const isStep1Valid = () => {
+    const senhaRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{8,}$/
+    return formData.name.trim() !== '' && 
+           formData.username.trim() !== '' && 
+           /^[a-zA-Z0-9_]{3,20}$/.test(formData.username) &&
+           formData.cpfCnpj.replace(/\D/g, '').length >= 11 &&
+           formData.razaoSocial.trim() !== '' &&
+           formData.email.trim() !== '' &&
+           /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email) &&
+           formData.phone.replace(/\D/g, '').length === 11 &&
+           formData.senha.trim() !== '' &&
+           senhaRegex.test(formData.senha) &&
+           formData.confirmarSenha.trim() !== '' &&
+           formData.senha === formData.confirmarSenha
+  }
+
+  const isStep2Valid = () => {
+    return formData.cep.replace(/\D/g, '').length === 8 &&
+           formData.street.trim() !== '' &&
+           formData.number.trim() !== '' &&
+           formData.neighborhood.trim() !== '' &&
+           formData.city.trim() !== '' &&
+           formData.state.trim() !== ''
+  }
+
+  const isStep3Valid = () => {
+    return true // Step 3 só precisa aceitar os termos, validado em isCurrentStepValid
+  }
+
+  const isCurrentStepValid = () => {
+    if (step === 1) return isStep1Valid()
+    if (step === 2) return isStep2Valid()
+    if (step === 3) return isStep3Valid() && termsAccepted
+    return true
+  }

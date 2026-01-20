@@ -115,10 +115,10 @@ export default function Cadastro() {
         <div className="max-w-2xl mx-auto">
           <div className="text-center mb-8">
             <h1 className="text-4xl font-bold text-gray-900 mb-4">
-              Comece seu teste grátis
+              Comece seu teste agora mesmo
             </h1>
             <p className="text-xl text-gray-600">
-              7 dias • Sem cartão de crédito • Cancele quando quiser
+              7 dias • Cancele quando quiser
             </p>
           </div>
 
@@ -177,7 +177,7 @@ export default function Cadastro() {
 
               <div>
                 <label className="block text-sm font-medium text-gray-700 mb-2">
-                  Email empresarial *
+                  Email empresarial (Login) *
                 </label>
                 <input
                   {...register('email')}

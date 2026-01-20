@@ -133,13 +133,13 @@ export default function Recursos() {
           </div>
           <div className="bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl p-12 text-center text-white max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold mb-4">Pronto para transformar sua emissão de notas?</h2>
-            <p className="text-xl mb-8 opacity-90">Comece hoje mesmo e descubra como é fácil emitir notas fiscais</p>
+            <p className="text-xl mb-8 opacity-90">Escolha seu plano e comece hoje mesmo</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="/cadastro" className="bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">
-                Começar Grátis
+              <Link href="/precos" className="bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">
+                Ver Planos e Assinar
               </Link>
-              <Link href="/precos" className="bg-transparent border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white/10 transition">
-                Ver Preços
+              <Link href="/contato" className="bg-transparent border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white/10 transition">
+                Falar com Especialista
               </Link>
             </div>
           </div>

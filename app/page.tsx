@@ -8,8 +8,9 @@ export default function Home() {
     <div className="min-h-screen">
       <Header />
 
+      <main role="main">
       {/* Hero com fundo roxo vibrante */}
-      <section className="relative min-h-screen flex items-center overflow-hidden bg-gradient-to-br from-violet-600 via-purple-600 to-indigo-700">
+      <section className="relative min-h-screen flex items-center overflow-hidden bg-gradient-to-br from-violet-600 via-purple-600 to-indigo-700" aria-label="Seção principal - Apresentação do EmiteMax">
         {/* Círculos animados */}
         <div className="absolute inset-0">
           <div className="absolute top-20 left-10 w-72 h-72 bg-pink-500 rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-blob"></div>
@@ -42,10 +43,10 @@ export default function Home() {
 
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link 
-                  href="/cadastro"
+                  href="/precos"
                   className="group relative inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-purple-700 bg-gradient-to-r from-yellow-300 to-orange-400 rounded-xl shadow-2xl hover:shadow-orange-500/50 hover:scale-105 transition-all"
                 >
-                  Começar Grátis
+                  Ver Planos e Assinar
                   <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </Link>
                 
@@ -53,7 +54,7 @@ export default function Home() {
                   href="/precos"
                   className="inline-flex items-center justify-center px-8 py-4 text-lg font-semibold text-white bg-white/10 backdrop-blur-md border-2 border-white/30 rounded-xl hover:bg-white/20 transition-all"
                 >
-                  Ver Planos
+                  Conheça os Recursos
                 </Link>
               </div>
 
@@ -62,10 +63,10 @@ export default function Home() {
                   <CheckCircle className="w-6 h-6 text-green-400" />
                   <span className="font-medium">7 dias grátis</span>
                 </div>
-                <div className="flex items-center gap-2">
+                {/* <div className="flex items-center gap-2">
                   <CheckCircle className="w-6 h-6 text-green-400" />
                   <span className="font-medium">Sem cartão</span>
-                </div>
+                </div> */}
                 <div className="flex items-center gap-2">
                   <CheckCircle className="w-6 h-6 text-green-400" />
                   <span className="font-medium">Cancele quando quiser</span>
@@ -237,17 +238,17 @@ export default function Home() {
 
             <p className="text-2xl text-purple-100 mb-12 leading-relaxed">
               Comece agora mesmo com <strong className="text-white">7 dias grátis</strong>.
-              <br />Sem cartão de crédito. Cancele quando quiser.
+              <br />Cancele quando quiser.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-6 justify-center mb-12">
-              <Link
+              {/* <Link
                 href="/cadastro"
                 className="group inline-flex items-center justify-center px-12 py-6 text-xl font-black text-purple-700 bg-gradient-to-r from-yellow-300 to-orange-400 rounded-2xl shadow-2xl hover:shadow-orange-500/50 hover:scale-110 transition-all"
               >
                 Começar Agora Grátis
                 <ArrowRight className="ml-3 w-6 h-6 group-hover:translate-x-2 transition-transform" />
-              </Link>
+              </Link> */}
               
               <Link
                 href="/precos"
@@ -278,6 +279,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      </main>
 
       <Footer />
     </div>
