@@ -1,4 +1,61 @@
-# 🚀 Guia de Deploy - EmiteMax Site no VPS Hostinger
+# Criar script de restauração rápida
+cat > /root/restore-emitemax-traefik.sh << 'SCRIPT'
+#!/bin/bash
+echo "Restaurando configuração do EmiteMax no Traefik..."
+if [ ! -f /etc/easypanel/traefik/config/emitemax.yaml ]; then
+    echo "Arquivo emitemax.yaml não existe, criando..."
+    cat > /etc/easypanel/traefik/config/emitemax.yaml << 'EOF'
+{
+  "http": {
+    "routers": {
+      "http-emitemax": {
+        "service": "emitemax",
+        "rule": "Host(`emitemax.com.br`) || Host(`www.emitemax.com.br`)",
+        "priority": 5,
+        "middlewares": [],
+        "entryPoints": ["http"]
+      },
+      "https-emitemax": {
+        "service": "emitemax",
+        "rule": "Host(`emitemax.com.br`) || Host(`www.emitemax.com.br`)",
+        "priority": 5,
+        "middlewares": [],
+        "tls": {
+          "certResolver": "letsencrypt",
+          "domains": [{
+            "main": "emitemax.com.br",
+            "sans": ["www.emitemax.com.br"]
+          }]
+        },
+        "entryPoints": ["https"]
+      }
+    },
+    "services": {
+      "emitemax": {
+        "loadBalancer": {
+          "servers": [{
+            "url": "http://31.97.14.19:3001"
+          }],
+          "passHostHeader": true
+        }
+      }
+    }
+  }
+}
+EOF
+fi
+
+# Recarregar Traefik
+TRAEFIK_ID=$(docker ps | grep traefik | awk '{print $1}')
+docker kill --signal=SIGHUP $TRAEFIK_ID
+echo "Configuração restaurada! Site deve estar acessível em https://emitemax.com.br"
+SCRIPT
+
+# Tornar executável
+chmod +x /root/restore-emitemax-traefik.sh
+
+# Testar o script
+/root/restore-emitemax-traefik.sh# 🚀 Guia de Deploy - EmiteMax Site no VPS Hostinger
 
 ## 📋 Pré-requisitos no VPS
 
