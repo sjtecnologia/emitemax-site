@@ -51,7 +51,7 @@ export default function Home() {
                 </Link>
                 
                 <Link 
-                  href="/precos"
+                  href="/recursos"
                   className="inline-flex items-center justify-center px-8 py-4 text-lg font-semibold text-white bg-white/10 backdrop-blur-md border-2 border-white/30 rounded-xl hover:bg-white/20 transition-all"
                 >
                   Conheça os Recursos
