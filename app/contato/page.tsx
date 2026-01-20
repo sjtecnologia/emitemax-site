@@ -23,27 +23,18 @@ export default function Contato() {
     setErro('')
 
     try {
-      // FormSubmit - serviço gratuito de envio de emails
-      const response = await fetch('https://formsubmit.co/ajax/contato@emitemax.com.br', {
+      // Usar nossa própria API
+      const response = await fetch('/api/contact', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
-          'Accept': 'application/json'
         },
-        body: JSON.stringify({
-          name: formData.nome,
-          email: formData.email,
-          phone: formData.telefone,
-          company: formData.empresa,
-          message: formData.mensagem,
-          _subject: `Novo contato de ${formData.nome} - Site EmiteMax`,
-          _template: 'table'
-        }),
+        body: JSON.stringify(formData),
       })
 
       const data = await response.json()
 
-      if (response.ok && data.success !== false) {
+      if (response.ok && data.success) {
         setSucesso(true)
         setFormData({
           nome: '',
@@ -53,7 +44,7 @@ export default function Contato() {
           mensagem: '',
         })
       } else {
-        setErro(data.message || 'Erro ao enviar mensagem. Tente novamente.')
+        setErro(data.error || 'Erro ao enviar mensagem. Tente novamente.')
       }
     } catch (error) {
       setErro('Erro ao enviar mensagem. Verifique sua conexão e tente novamente.')
