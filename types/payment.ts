@@ -64,8 +64,3 @@ export interface PlanoInfo {
   recursos: string[]
   popular: boolean
 }
-
-// Interface de compatibilidade para arquivos antigos que ainda importam isso
-export interface PagBankSubscriptionRequest {
-  [key: string]: any;
-}

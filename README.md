@@ -2,39 +2,33 @@
 
 Site institucional e sistema de assinaturas para o EmiteMax, uma plataforma completa de emissão de NFe e NFCe.
 
-## 🚀 Status da Integração PagBank
+## 🚀 Status do Sistema
 
-### ✅ Implementado e Pronto
+### ✅ Implementado e Funcionando
 - Sistema completo de assinaturas recorrentes
 - 5 planos configurados (R$ 60 a R$ 300/mês)
-- API routes para criar planos e assinaturas
+- Integração com Mercado Pago
 - Webhooks para notificações de pagamento
-- Modal de checkout com 3 etapas
+- Modal de checkout com formulário completo
 - Validação e formatação automática de campos
-- Documentação completa (10+ arquivos)
-
-### ⏳ Aguardando Aprovação PagBank
-- **Status:** Conta precisa de aprovação para API de Assinaturas
-- **Erro:** `merchant_unauthorized - approval is pending`
-- **Ação:** Solicite via https://app.pipefy.com/public/form/sBlh9Nq6
-- **Prazo:** 2-5 dias úteis
-- **Guia:** [GUIA_SOLICITACAO_APROVACAO.md](./GUIA_SOLICITACAO_APROVACAO.md)
+- Sistema de tickets de suporte
 
 ## 📋 Funcionalidades
 
 - ✅ Site institucional responsivo
 - ✅ Página de preços com 5 planos
-- ✅ Sistema de assinatura com PagBank
-- ✅ Checkout completo em 3 etapas
-- ✅ Integração com API do PagBank
+- ✅ Sistema de assinatura com Mercado Pago
+- ✅ Checkout completo e seguro
 - ✅ Webhooks para notificações automáticas
 - ✅ Página de sucesso/erro de pagamento
+- ✅ Sistema de contato e suporte via tickets
 
 ## 📋 Pré-requisitos
 
 - Node.js 18+ 
 - npm ou yarn
-- Conta no PagBank (sandbox ou produção)
+- Conta no Mercado Pago
+- PostgreSQL (para produção)
 
 ## 🔧 Instalação
 
@@ -47,29 +41,27 @@ npm install
 
 # Configurar variáveis de ambiente
 cp .env.example .env.local
-# Edite .env.local com suas credenciais do PagBank
+# Edite .env.local com suas credenciais
 ```
 
-## ⚙️ Configuração do PagBank
+## ⚙️ Configuração
 
-1. **Obter credenciais**:
-   - Sandbox: https://sandbox.pagseguro.uol.com.br/
-   - Produção: https://pagseguro.uol.com.br/
+1. **Obter credenciais do Mercado Pago**:
+   - Acesse: https://www.mercadopago.com.br/developers
+   - Crie uma aplicação
+   - Copie as credenciais (Access Token)
 
 2. **Configurar .env.local**:
    ```env
-   PAGBANK_TOKEN=seu_token_aqui
-   PAGBANK_API_URL=https://sandbox.api.pagseguro.com
+   MERCADOPAGO_ACCESS_TOKEN=seu_access_token_aqui
    NEXT_PUBLIC_APP_URL=http://localhost:3000
-   PAGBANK_EMAIL=seu_email@exemplo.com
+   DATABASE_URL=sua_connection_string_postgresql
    ```
 
-3. **Criar planos no PagBank**:
-   ```bash
-   npm run pagbank:setup
-   ```
+3. **Configurar banco de dados**:
+   - Consulte [docs/guias/GUIA_BANCO_DE_DADOS.md](docs/guias/GUIA_BANCO_DE_DADOS.md)
 
-📚 **Documentação completa**: [QUICKSTART_PAGBANK.md](./QUICKSTART_PAGBANK.md)
+📚 **Documentação completa**: [docs/guias/GUIA_MERCADOPAGO.md](docs/guias/GUIA_MERCADOPAGO.md)
 
 ## 🏃 Executando o Projeto
 
@@ -95,43 +87,27 @@ Abra [http://localhost:3000](http://localhost:3000) no navegador.
 emitemax-site/
 ├── app/                      # Páginas e rotas da aplicação
 │   ├── api/                 # API Routes
-│   │   └── pagbank/         # Integração PagBank
+│   │   └── mercadopago/     # Integração Mercado Pago
 │   ├── precos/              # Página de preços
 │   ├── sucesso/             # Página de sucesso
 │   └── ...
 ├── components/              # Componentes React
-│   ├── CheckoutModal.tsx    # Modal de pagamento
+│   ├── PaymentModal.tsx     # Modal de pagamento
 │   └── ...
 ├── types/                   # Tipos TypeScript
-│   └── pagbank.ts          # Tipos da API PagBank
 ├── scripts/                 # Scripts auxiliares
-│   └── setup-pagbank-plans.js
+├── docs/                    # Documentação técnica
+├── database/                # Scripts SQL
 └── public/                  # Arquivos estáticos
 ```
 
-## 🧪 Testando
-
-### Dados de Teste (Sandbox)
-
-**Cartão de Crédito Aprovado**:
-```
-Número: 4111 1111 1111 1111
-Validade: 12/2028
-CVV: 123
-Nome: TESTE DA SILVA
-```
-
-**CPF de Teste**: 123.456.789-09  
-**CEP de Teste**: 01310-100
-
-📚 **Mais exemplos**: [TESTES_API_PAGBANK.md](./TESTES_API_PAGBANK.md)
-
 ## 📚 Documentação
 
-- [🚀 Quick Start - PagBank](./QUICKSTART_PAGBANK.md)
-- [📖 Guia Completo de Integração](./GUIA_PAGBANK.md)
-- [🧪 Exemplos de Testes da API](./TESTES_API_PAGBANK.md)
-- [📊 Resumo da Implementação](./RESUMO_IMPLEMENTACAO.md)
+- [📖 Guia Mercado Pago](docs/guias/GUIA_MERCADOPAGO.md)
+- [🗄️ Guia Banco de Dados](docs/guias/GUIA_BANCO_DE_DADOS.md)
+- [🚀 Guia de Deploy VPS](docs/guias/GUIA_DEPLOY_VPS.md)
+- [🔗 Guia Webhooks](docs/guias/GUIA_WEBHOOKS.md)
+- [📊 Resumo da Implementação](docs/RESUMO_IMPLEMENTACAO.md)
 
 ## 🔐 Segurança
 
@@ -143,15 +119,17 @@ Nome: TESTE DA SILVA
 
 ## 🚀 Deploy
 
-### Vercel (Recomendado)
+### VPS Hostinger
 
-1. Conecte seu repositório no Vercel
-2. Configure as variáveis de ambiente
-3. Deploy automático!
+```bash
+cd /root/apps/emitemax-site
+git pull origin main
+npm install
+npm run build
+pm2 restart emitemax
+```
 
-### Outras Plataformas
-
-Consulte a [documentação do Next.js](https://nextjs.org/docs/app/building-your-application/deploying).
+Consulte o [Guia de Deploy VPS](docs/guias/GUIA_DEPLOY_VPS.md) para mais detalhes.
 
 ## 🛠️ Tecnologias
 
@@ -159,15 +137,15 @@ Consulte a [documentação do Next.js](https://nextjs.org/docs/app/building-your
 - **React**: 19.2
 - **TypeScript**: 5
 - **Estilização**: Tailwind CSS 4
-- **Pagamentos**: PagBank API
+- **Pagamentos**: Mercado Pago
 - **Formulários**: React Hook Form + Zod
 - **HTTP Client**: Axios
+- **Banco de dados**: PostgreSQL
 
 ## 📞 Suporte
 
 - **Email**: suporte@emitemax.com.br
 - **WhatsApp**: (disponível no site)
-- **Documentação PagBank**: https://dev.pagseguro.uol.com.br/
 
 ## 📄 Licença
 

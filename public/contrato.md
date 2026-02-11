@@ -165,7 +165,7 @@ h) Paralisações, greves ou outras interrupções nos serviços governamentais.
 
 **III.2.** Pela prestação dos serviços de licenciamento e manutenção do software, fica estipulado o valor mensal do plano contratado, a ser cobrado mensalmente via:
 
-a) Cartão de crédito previamente cadastrado na plataforma de pagamento (PagBank); ou
+a) Cartão de crédito previamente cadastrado na plataforma de pagamento (Mercado Pago); ou
 b) Boleto bancário enviado até o 5º dia útil do mês; ou
 c) PIX com QR Code enviado via email.
 
@@ -431,7 +431,7 @@ A LICENCIANTE declara que **NÃO** realiza transferência de dados pessoais para
 
 A LICENCIANTE utiliza os seguintes suboperadores para prestação do serviço:
 - **Hospedagem:** [Nome do provedor de cloud/hosting brasileiro]
-- **Pagamentos:** PagBank (PagSeguro Internet S.A.)
+- **Pagamentos:** Mercado Pago (MercadoLivre Tecnologia Ltda.)
 - **Email:** [Provedor de serviço de email]
 
 X.10.1. A LICENCIANTE garante que todos os suboperadores cumprem a LGPD e possuem medidas adequadas de segurança.
