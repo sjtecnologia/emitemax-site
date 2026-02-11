@@ -79,7 +79,6 @@ const recursos = [
     detalhes: [
       'Suporte por email e chat',
       'Base de conhecimento completa',
-      'Tutoriais em vídeo',
       'Onboarding personalizado'
     ]
   },
