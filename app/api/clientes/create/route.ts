@@ -1,18 +1,21 @@
 import { NextRequest, NextResponse } from 'next/server'
 import pool from '@/lib/db'
-import { execSync } from 'child_process'
+import { scryptSync, randomBytes } from 'crypto'
 
 
-// Função para gerar hash usando Werkzeug Python
+// Função para gerar hash compatível com Werkzeug scrypt (Python/Flask)
+// Formato: scrypt:32768:8:1$salt$hash
 function generateScryptHash(password: string): string {
-  try {
-    const scriptPath = process.cwd() + "/scripts/generate_password_hash.py"
-    const result = execSync(`python3 ${scriptPath} "${password}"`, { encoding: "utf-8" })
-    return result.trim()
-  } catch (error: any) {
-    console.error("Erro ao gerar hash:", error.message)
-    throw new Error("Erro ao gerar hash de senha")
-  }
+  const salt = randomBytes(16).toString('hex')
+  const n = 32768 // cost factor
+  const r = 8     // block size
+  const p = 1     // parallelization
+  const keylen = 64
+
+  const derivedKey = scryptSync(password, salt, keylen, { N: n, r, p })
+  const hash = derivedKey.toString('hex')
+
+  return `scrypt:${n}:${r}:${p}$${salt}$${hash}`
 }
 export async function POST(request: NextRequest) {
   const client = await pool.connect()
