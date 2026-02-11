@@ -6,9 +6,8 @@ export const dynamic = 'force-dynamic'
 const PAGBANK_API_URL = process.env.PAGBANK_API_URL || 'https://sandbox.api.pagseguro.com'
 const PAGBANK_TOKEN = process.env.PAGBANK_TOKEN
 
-if (!PAGBANK_TOKEN) {
-  console.error('PAGBANK_TOKEN não configurado no arquivo .env.local')
-}
+// Nota: Rota mantida para compatibilidade, mas não está em uso
+// Sistema utiliza Mercado Pago como gateway de pagamento principal
 
 // Criar um plano de assinatura no PagBank
 export async function POST(request: NextRequest) {
