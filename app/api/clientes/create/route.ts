@@ -7,12 +7,13 @@ import { scryptSync, randomBytes } from 'crypto'
 // Formato: scrypt:32768:8:1$salt$hash
 function generateScryptHash(password: string): string {
   const salt = randomBytes(16).toString('hex')
-  const n = 32768 // cost factor
+  const n = 16384 // cost factor (compatível com servidores com menos memória)
   const r = 8     // block size
   const p = 1     // parallelization
-  const keylen = 64
+  const keylen = 32
+  const maxmem = 128 * n * r * 2 // garantir memória suficiente
 
-  const derivedKey = scryptSync(password, salt, keylen, { N: n, r, p })
+  const derivedKey = scryptSync(password, salt, keylen, { N: n, r, p, maxmem })
   const hash = derivedKey.toString('hex')
 
   return `scrypt:${n}:${r}:${p}$${salt}$${hash}`
