@@ -184,51 +184,13 @@ export default function Precos() {
             ))}
           </div>
 
-          <div className="mt-16 bg-gradient-to-r from-blue-50 to-purple-50 rounded-2xl p-8 max-w-4xl mx-auto">
-            <div className="text-center">
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">Plano Avulso</h2>
-              <p className="text-xl text-gray-600 mb-6">
-                Precisa emitir poucas notas? Pague apenas pelo que usar!
-              </p>
-              <div className="flex items-center justify-center gap-4 mb-6">
-                <div>
-                  <p className="text-4xl font-bold text-purple-600">R$ 0</p>
-                  <p className="text-gray-600">mensalidade</p>
-                </div>
-                <div className="text-3xl text-gray-400">+</div>
-                <div>
-                  <p className="text-4xl font-bold text-blue-600">R$ 2,00</p>
-                  <p className="text-gray-600">por NFe emitida</p>
-                </div>
-              </div>
-              <ul className="text-left max-w-md mx-auto space-y-2 mb-6">
-                <li className="flex items-start">
-                  <Check className="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-0.5" />
-                  <span className="text-gray-700">Sem limite de notas</span>
-                </li>
-                <li className="flex items-start">
-                  <Check className="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-0.5" />
-                  <span className="text-gray-700">Pague apenas pelo que usar</span>
-                </li>
-                <li className="flex items-start">
-                  <Check className="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-0.5" />
-                  <span className="text-gray-700">Ideal para quem emite poucas NFes</span>
-                </li>
-                <li className="flex items-start">
-                  <Check className="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-0.5" />
-                  <span className="text-gray-700">Todos os recursos essenciais inclusos</span>
-                </li>
-              </ul>
-              <Link
-                href="/cadastro"
-                className="inline-block bg-gradient-to-r from-blue-600 to-purple-600 text-white px-8 py-3 rounded-lg font-semibold hover:from-blue-700 hover:to-purple-700 transition"
-              >
-                Começar com Plano Avulso
-              </Link>
-            </div>
+          <div className="mt-12 text-center bg-blue-50 rounded-xl p-6 max-w-2xl mx-auto">
+            <p className="text-gray-700 text-lg">
+              <span className="font-semibold text-blue-600">NFe Excedente:</span> R$ 2,00 por nota adicional ao limite do plano
+            </p>
           </div>
 
-          <div className="mt-12 text-center">
+          <div className="mt-8 text-center">
             <p className="text-gray-600 mb-4">
               Precisa de um plano personalizado para sua empresa?
             </p>
