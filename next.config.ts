@@ -4,8 +4,25 @@ const nextConfig: NextConfig = {
   // output: 'export', // Removido para permitir API routes
   reactCompiler: true,
   trailingSlash: true,
+  
+  // Otimizações de performance
+  compress: true,
+  poweredByHeader: false,
+  
+  // Configuração de imagens
   images: {
     unoptimized: true,
+    formats: ['image/webp', 'image/avif'],
+    deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],
+    imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
+  },
+  
+  // Desempenho de build
+  swcMinify: true,
+  
+  // Experimental features para melhor SEO
+  experimental: {
+    optimizePackageImports: ['lucide-react'],
   },
   async headers() {
     return [
@@ -56,7 +73,7 @@ const nextConfig: NextConfig = {
           },
           {
             key: 'Content-Security-Policy',
-            value: "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://api.emitemax.com.br;",
+            value: "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://api.emitemax.com.br https://www.google-analytics.com https://analytics.google.com;",
           },
         ],
       },

@@ -1,9 +1,23 @@
-'use client'
-
 import { Check, Zap, Shield, BarChart, Clock, Smartphone, Cloud, HeadphonesIcon } from 'lucide-react'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import Link from 'next/link'
+import type { Metadata } from 'next'
+
+export const metadata: Metadata = {
+  title: 'Recursos',
+  description:
+    'Conheça todos os recursos do EmiteMax: emissão rápida de NFe, segurança total, IA para NCM, relatórios completos, multi-empresas e suporte 24/7.',
+  alternates: {
+    canonical: '/recursos/',
+  },
+  openGraph: {
+    url: '/recursos/',
+    title: 'Recursos | EmiteMax',
+    description:
+      'Conheça todos os recursos do EmiteMax: emissão rápida de NFe, segurança total, IA para NCM, relatórios completos e muito mais.',
+  },
+}
 
 const recursos = [
   {
