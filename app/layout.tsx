@@ -109,7 +109,7 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
       </head>
       <body className={inter.className}>
-        <GoogleAnalytics ga_id="G-XXXXXXXXXX" />
+        <GoogleAnalytics ga_id="G-7MSTWYD4BS" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
