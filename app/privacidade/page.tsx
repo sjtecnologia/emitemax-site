@@ -1,6 +1,23 @@
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 
+import type { Metadata } from 'next'
+
+export const metadata: Metadata = {
+  title: 'Política de Privacidade',
+  description:
+    'Entenda como o EmiteMax coleta, usa e protege seus dados em conformidade com a LGPD.',
+  alternates: {
+    canonical: '/privacidade/',
+  },
+  openGraph: {
+    url: '/privacidade/',
+    title: 'Política de Privacidade | EmiteMax',
+    description:
+      'Entenda como o EmiteMax coleta, usa e protege seus dados em conformidade com a LGPD.',
+  },
+}
+
 export default function Privacidade() {
   return (
     <div className="min-h-screen bg-gray-50">

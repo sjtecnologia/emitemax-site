@@ -2,6 +2,23 @@ import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import { Users, Award, Code, TrendingUp, Shield, Zap, HeartHandshake, Target } from 'lucide-react'
 
+import type { Metadata } from 'next'
+
+export const metadata: Metadata = {
+  title: 'Sobre',
+  description:
+    'Conheça a história do EmiteMax: parceria entre tradição contábil e inovação tecnológica para emissão de NFe com IA.',
+  alternates: {
+    canonical: '/sobre/',
+  },
+  openGraph: {
+    url: '/sobre/',
+    title: 'Sobre | EmiteMax',
+    description:
+      'Conheça a história do EmiteMax: parceria entre tradição contábil e inovação tecnológica para emissão de NFe com IA.',
+  },
+}
+
 export default function Sobre() {
   return (
     <div className="min-h-screen bg-gray-50">

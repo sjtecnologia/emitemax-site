@@ -3,6 +3,23 @@ import { ArrowRight, CheckCircle, Zap, Shield, Brain, Users, BarChart3, Clock, S
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 
+import type { Metadata } from 'next'
+
+export const metadata: Metadata = {
+  title: 'Emissão de NFe com Inteligência Artificial',
+  description:
+    'Sistema completo para emissão de NFe, NFCe e NFSe com sugestão automática de NCM por Inteligência Artificial. Teste grátis por 7 dias.',
+  alternates: {
+    canonical: '/',
+  },
+  openGraph: {
+    url: '/',
+    title: 'EmiteMax - Emissão de NFe com Inteligência Artificial',
+    description:
+      'Sistema completo para emissão de NFe, NFCe e NFSe com sugestão automática de NCM por Inteligência Artificial. Teste grátis por 7 dias.',
+  },
+}
+
 export default function Home() {
   return (
     <div className="min-h-screen">

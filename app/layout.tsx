@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     title: 'EmiteMax - Emissão de NFe com Inteligência Artificial',
     description: 'Sistema completo para emissão de Notas Fiscais com IA que sugere NCM automaticamente. Teste grátis!',
     images: [{
-      url: '/emitemax-logo.png',
+      url: '/opengraph-image',
       width: 1200,
       height: 630,
       alt: 'EmiteMax - Sistema de Emissão de NFe'
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'EmiteMax - Emissão de NFe com IA',
     description: 'Sistema completo para emissão de Notas Fiscais com sugestão automática de NCM usando IA',
-    images: ['/emitemax-logo.png'],
+    images: ['/twitter-image'],
   },
   icons: {
     icon: [
@@ -62,9 +62,52 @@ export default function RootLayout({
 }: {
   children: React.ReactNode
 }) {
+  const structuredData = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Organization',
+        '@id': 'https://emitemax.com.br/#organization',
+        name: 'EmiteMax',
+        url: 'https://emitemax.com.br/',
+        logo: {
+          '@type': 'ImageObject',
+          url: 'https://emitemax.com.br/emitemax-logo.png',
+        },
+      },
+      {
+        '@type': 'WebSite',
+        '@id': 'https://emitemax.com.br/#website',
+        url: 'https://emitemax.com.br/',
+        name: 'EmiteMax',
+        publisher: {
+          '@id': 'https://emitemax.com.br/#organization',
+        },
+        inLanguage: 'pt-BR',
+      },
+      {
+        '@type': 'SoftwareApplication',
+        '@id': 'https://emitemax.com.br/#software',
+        name: 'EmiteMax',
+        applicationCategory: 'BusinessApplication',
+        operatingSystem: 'Web',
+        url: 'https://emitemax.com.br/',
+        description:
+          'Sistema completo para emissão de Notas Fiscais Eletrônicas (NFe, NFCe, NFSe) com sugestão automática de NCM usando Inteligência Artificial.',
+        publisher: {
+          '@id': 'https://emitemax.com.br/#organization',
+        },
+      },
+    ],
+  }
+
   return (
     <html lang="pt-BR" suppressHydrationWarning>
       <body className={inter.className}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+        />
         {children}
         <WhatsAppButton />
       </body>

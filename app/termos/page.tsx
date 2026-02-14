@@ -1,6 +1,21 @@
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 
+import type { Metadata } from 'next'
+
+export const metadata: Metadata = {
+  title: 'Termos de Uso',
+  description: 'Leia os Termos de Uso da plataforma EmiteMax.',
+  alternates: {
+    canonical: '/termos/',
+  },
+  openGraph: {
+    url: '/termos/',
+    title: 'Termos de Uso | EmiteMax',
+    description: 'Leia os Termos de Uso da plataforma EmiteMax.',
+  },
+}
+
 export default function Termos() {
   return (
     <div className="min-h-screen bg-gray-50">
