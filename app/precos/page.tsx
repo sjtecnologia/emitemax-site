@@ -265,6 +265,7 @@ export default function Precos() {
       )}
 
       <Footer />
-    </div>
+      </div>
+    </>
   )
 }
