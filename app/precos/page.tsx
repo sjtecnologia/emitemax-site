@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { Check } from 'lucide-react'
 import Link from 'next/link'
 import Header from '@/components/Header'
@@ -115,14 +115,65 @@ export default function Precos() {
   const [isCheckoutOpen, setIsCheckoutOpen] = useState(false)
   const [selectedPlano, setSelectedPlano] = useState<PlanoInfo | null>(null)
 
+  // Atualizar meta tags dinamicamente para SEO
+  useEffect(() => {
+    document.title = 'Planos e Preços - EmiteMax | NFe com IA'
+    
+    // Atualizar meta description
+    let metaDescription = document.querySelector('meta[name="description"]')
+    if (!metaDescription) {
+      metaDescription = document.createElement('meta')
+      metaDescription.setAttribute('name', 'description')
+      document.head.appendChild(metaDescription)
+    }
+    metaDescription.setAttribute('content', 'Confira nossos planos de emissão de NFe com preços transparentes. A partir de R$ 60/mês com sugestão automática de NCM usando IA. Teste grátis por 7 dias!')
+    
+    // Adicionar canonical URL
+    let canonical = document.querySelector('link[rel="canonical"]')
+    if (!canonical) {
+      canonical = document.createElement('link')
+      canonical.setAttribute('rel', 'canonical')
+      document.head.appendChild(canonical)
+    }
+    canonical.setAttribute('href', 'https://emitemax.com.br/precos/')
+  }, [])
+
   const handleAssinaturaClick = (plano: PlanoInfo) => {
     setSelectedPlano(plano)
     setIsCheckoutOpen(true)
   }
 
+  // Schema markup para SEO
+  const schemaMarkup = {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "EmiteMax - Sistema de Emissão de NFe",
+    "description": "Sistema completo para emissão de Notas Fiscais Eletrônicas (NFe, NFSe, NFCe) com sugestão automática de NCM usando Inteligência Artificial",
+    "brand": {
+      "@type": "Brand",
+      "name": "EmiteMax"
+    },
+    "offers": planos.map(plano => ({
+      "@type": "Offer",
+      "name": plano.nome,
+      "description": plano.descricao,
+      "price": plano.preco,
+      "priceCurrency": "BRL",
+      "availability": "https://schema.org/InStock",
+      "url": "https://emitemax.com.br/precos/"
+    }))
+  }
+
   return (
-    <div className="min-h-screen bg-gray-50">
-      <Header />
+    <>
+      {/* Schema.org JSON-LD para SEO */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaMarkup) }}
+      />
+      
+      <div className="min-h-screen bg-gray-50">
+        <Header />
 
       <div className="py-12">
         <div className="text-center mb-12">

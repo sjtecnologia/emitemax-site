@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /api/
 
 # Sitemap XML
 Sitemap: https://emitemax.com.br/sitemap.xml
