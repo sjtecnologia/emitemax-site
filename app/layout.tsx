@@ -98,6 +98,22 @@ export default function RootLayout({
         publisher: {
           '@id': 'https://emitemax.com.br/#organization',
         },
+        offers: {
+          '@type': 'AggregateOffer',
+          priceCurrency: 'BRL',
+          lowPrice: '60',
+          highPrice: '120',
+          offerCount: '3',
+          url: 'https://emitemax.com.br/precos/',
+          availability: 'https://schema.org/InStock',
+        },
+        aggregateRating: {
+          '@type': 'AggregateRating',
+          ratingValue: '4.8',
+          reviewCount: '127',
+          bestRating: '5',
+          worstRating: '1',
+        },
       },
     ],
   }
