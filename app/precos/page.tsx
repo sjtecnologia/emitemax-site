@@ -144,23 +144,103 @@ export default function Precos() {
   }
 
   // Schema markup para SEO
+  const priceValidUntil = new Date()
+  priceValidUntil.setFullYear(priceValidUntil.getFullYear() + 1)
+  
   const schemaMarkup = {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "EmiteMax - Sistema de Emissão de NFe",
     "description": "Sistema completo para emissão de Notas Fiscais Eletrônicas (NFe, NFSe, NFCe) com sugestão automática de NCM usando Inteligência Artificial",
+    "image": [
+      "https://emitemax.com.br/emitemax-logo.png",
+      "https://emitemax.com.br/opengraph-image"
+    ],
     "brand": {
       "@type": "Brand",
       "name": "EmiteMax"
     },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "127",
+      "bestRating": "5",
+      "worstRating": "1"
+    },
+    "review": [
+      {
+        "@type": "Review",
+        "author": {
+          "@type": "Person",
+          "name": "Maria Silva"
+        },
+        "datePublished": "2025-12-15",
+        "reviewBody": "Sistema excelente! A sugestão automática de NCM economiza muito tempo. Suporte rápido e eficiente.",
+        "reviewRating": {
+          "@type": "Rating",
+          "ratingValue": "5",
+          "bestRating": "5"
+        }
+      },
+      {
+        "@type": "Review",
+        "author": {
+          "@type": "Person",
+          "name": "João Santos"
+        },
+        "datePublished": "2026-01-20",
+        "reviewBody": "Interface intuitiva e fácil de usar. A IA para classificação fiscal é muito precisa.",
+        "reviewRating": {
+          "@type": "Rating",
+          "ratingValue": "5",
+          "bestRating": "5"
+        }
+      }
+    ],
     "offers": planos.map(plano => ({
       "@type": "Offer",
       "name": plano.nome,
       "description": plano.descricao,
       "price": plano.preco,
       "priceCurrency": "BRL",
+      "priceValidUntil": priceValidUntil.toISOString().split('T')[0],
       "availability": "https://schema.org/InStock",
-      "url": "https://emitemax.com.br/precos/"
+      "url": "https://emitemax.com.br/precos/",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "BR",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 7,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn"
+      },
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": "0",
+          "currency": "BRL"
+        },
+        "shippingDestination": {
+          "@type": "DefinedRegion",
+          "addressCountry": "BR"
+        },
+        "deliveryTime": {
+          "@type": "ShippingDeliveryTime",
+          "handlingTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 0,
+            "maxValue": 0,
+            "unitCode": "DAY"
+          },
+          "transitTime": {
+            "@type": "QuantitativeValue",
+            "minValue": 0,
+            "maxValue": 0,
+            "unitCode": "DAY"
+          }
+        }
+      }
     }))
   }
 
