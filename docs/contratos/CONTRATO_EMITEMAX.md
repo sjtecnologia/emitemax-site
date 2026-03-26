@@ -439,9 +439,7 @@ d) A LICENCIANTE implementará medidas corretivas e preventivas imediatas.
 **X.12.** Encarregado de Dados (DPO):
 
 **LICENCIANTE:**
-- Nome: [Nome do DPO]
-- Email: dpo@emitemax.com.br
-- Telefone: [Telefone]
+- Email: contato@emitemax.com.br
 
 ---
 
