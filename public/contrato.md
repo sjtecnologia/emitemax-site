@@ -182,15 +182,7 @@ b) **Downgrade (plano inferior):** Efeito no próximo ciclo de cobrança.
 
 **III.4.1.** Caso a LICENCIADA ultrapasse o limite de notas fiscais do plano contratado no mês, será automaticamente cobrada tarifa adicional de R$ 2,00 (dois reais) por nota fiscal excedente.
 
-**III.5.** Existe também a modalidade **PLANO AVULSO** com as seguintes condições:
-
-- Mensalidade: R$ 0,00 (zero reais)
-- Cobrança: R$ 2,00 por NFe/NFCe emitida
-- Sem limite de notas
-- 1 usuário e 1 empresa
-- Todos os recursos essenciais inclusos
-
-**III.6.** A LICENCIADA pode cancelar a assinatura a qualquer momento através do painel de controle do sistema ou mediante comunicação escrita (email), com efeito imediato, não havendo devolução de valores já pagos referentes ao período em curso.
+**III.5.** A LICENCIADA pode cancelar a assinatura a qualquer momento através do painel de controle do sistema ou mediante comunicação escrita (email), com efeito imediato, não havendo devolução de valores já pagos referentes ao período em curso.
 
 ---
 

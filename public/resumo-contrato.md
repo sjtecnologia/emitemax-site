@@ -51,11 +51,6 @@ O **EmiteMax** é um sistema web para emitir e gerenciar Notas Fiscais Eletrôni
 - ✅ Ambiente 100% seguro (PCI DSS Compliant)
 - ✅ Cancele quando quiser sem multa
 
-### Plano Avulso:
-Aceita **PIX** ou **Cartão de Crédito**
-- Pagamento por nota emitida (R$ 2,00 cada)
-- Sem mensalidade fixa ou recorrência
-
 ### ⚠️ Atraso no pagamento:
 - Após **5 dias**: Suspensão do acesso
 - Após **10 dias**: Multa de 10% + juros de 1% ao mês
