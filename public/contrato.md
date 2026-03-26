@@ -799,75 +799,36 @@ d) E-mail e dados cadastrais informados pelo LICENCIADO no ato da contratação.
 
 ---
 
-**São José do Rio Preto, São Paulo, _____ de _________________ de 20___.**
-
----
-
-## ASSINATURAS
+## ACEITE ELETRÔNICO
 
 ### LICENCIANTE:
 
-**____________________________________________________________**
-
 **4YOUPET MARKETING PLACE E TECNOLOGIA LTDA**
-
 **CNPJ: 46.840.224/0001-02**
-
-**Nome do Representante Legal:** ______________________________
-
-**CPF:** _______________________
-
-**Cargo:** _____________________
+**Endereço:** Rua Saldanha Marinho, 3884, box 4, Vila Aurora, CEP 15014-300, São José do Rio Preto - SP
+**Representado digitalmente pela plataforma EmiteMax (www.emitemax.com.br)**
 
 ---
 
 ### LICENCIADO:
 
-**____________________________________________________________**
-
-**RAZÃO SOCIAL:** ______________________________________________
-
-**CNPJ:** ______________________________________________________
-
-**Nome do Representante Legal:** ______________________________
-
-**CPF:** _______________________
-
-**Cargo:** _____________________
+Identificado pelos dados informados no ato do cadastro e contratação do plano na plataforma **www.emitemax.com.br**, registrados eletronicamente conforme a Cláusula XIII.16 deste instrumento.
 
 ---
 
-**Testemunhas (Opcional):**
+### REGISTRO DE ACEITE:
 
-**1.** ____________________________
-Nome:
-CPF:
+| Campo | Dado Registrado |
+|---|---|
+| **Plano Contratado** | Conforme seleção na plataforma |
+| **Data e Hora do Aceite** | Registrada automaticamente (*timestamp*) |
+| **Endereço IP** | Registrado automaticamente |
+| **E-mail do Contratante** | Conforme cadastro na plataforma |
+| **CNPJ/CPF do Contratante** | Conforme cadastro na plataforma |
 
-**2.** ____________________________
-Nome:
-CPF:
+> O presente aceite eletrônico tem força de assinatura, nos termos da Cláusula XIII.16 e da legislação aplicável (Marco Civil da Internet — Lei nº 12.965/2014; Código Civil Brasileiro — Lei nº 10.406/2002, art. 107).
 
----
-
-## INFORMAÇÕES ADICIONAIS PARA PREENCHIMENTO
-
-**Plano Contratado:** ( ) Básico ( ) Intermediário ( ) Profissional ( ) Empresarial ( ) Ilimitado ( ) Avulso
-
-**Valor da Mensalidade:** R$ ______________
-
-**Forma de Pagamento:** ( ) Cartão de Crédito ( ) Boleto Bancário ( ) PIX
-
-**Data de Início da Vigência:** ____/____/________
-
-**Email para Notificações:** _________________________________
-
-**Telefone de Contato:** ____________________________________
-
----
-
-**Número do Contrato:** EmiteMax-______/20___
-
-**Data de Assinatura:** ____/____/________
+**Número do Contrato:** EmiteMax-[gerado automaticamente]
 
 ---
 
