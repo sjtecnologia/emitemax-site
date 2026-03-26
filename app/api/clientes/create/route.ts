@@ -35,6 +35,7 @@ export async function POST(request: NextRequest) {
       username,
       senha,
       endereco,
+      plano,
     } = body
 
     // Validações básicas
@@ -177,6 +178,36 @@ export async function POST(request: NextRequest) {
       INSERT INTO user_clients (user_id, client_id)
       VALUES ($1, $2)
     `, [userId, clienteData.cliente_id])
+
+    // Vincular cliente ao plano em assinaturas_cliente
+    if (plano?.nome) {
+      try {
+        const planoResult = await client.query(
+          `SELECT plano_id FROM planos_nfe WHERE LOWER(nome) ILIKE LOWER($1) AND ativo = true LIMIT 1`,
+          [`%${plano.nome}%`]
+        )
+
+        if (planoResult.rows.length > 0) {
+          const planoId = planoResult.rows[0].plano_id
+          const hoje = new Date().toISOString().split('T')[0]
+          const diaVencimento = new Date().getDate()
+
+          await client.query(`
+            INSERT INTO assinaturas_cliente (
+              cliente_id, plano_id, data_inicio, status, dia_vencimento,
+              nfes_consumidas, created_at, updated_at
+            ) VALUES ($1, $2, $3, 'ATIVA', $4, 0, NOW(), NOW())
+          `, [clienteData.cliente_id, planoId, hoje, diaVencimento])
+
+          console.log(`✅ Assinatura criada: cliente ${clienteData.cliente_id} → plano ${planoId} (${plano.nome})`)
+        } else {
+          console.warn(`⚠️ Plano não encontrado em planos_nfe para: "${plano.nome}"`)
+        }
+      } catch (assinaturaError: any) {
+        // Não bloqueia o cadastro se a assinatura falhar — loga para investigação
+        console.error('⚠️ Erro ao criar assinatura (cadastro concluído):', assinaturaError.message)
+      }
+    }
 
     console.log('=== CLIENTE CADASTRADO COM SUCESSO ===')
     console.log(`Cliente ID: ${clienteData.cliente_id}`)

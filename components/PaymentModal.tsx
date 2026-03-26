@@ -349,6 +349,11 @@ export default function PaymentModal({ isOpen, onClose, plano }: CheckoutModalPr
             nomeMunicipio: formData.city,
             uf: formData.state,
           },
+          plano: {
+            id: plano.id,
+            nome: plano.nome,
+            preco: plano.preco,
+          },
         }),
       })
 
