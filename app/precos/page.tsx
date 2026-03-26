@@ -109,21 +109,6 @@ const planos: PlanoInfo[] = [
     ],
     popular: false,
   },
-  {
-    id: 'plano-teste',
-    mercadopagoId: 'ef944e7b1da349d4924bbabb7b8b1216',
-    nome: 'Plano de Teste',
-    preco: 1,
-    periodo: 'mês',
-    descricao: '⚠️ Apenas para testes internos',
-    limite: '5 NFe/mês',
-    usuarios: '1 usuário',
-    empresas: '1 empresa',
-    recursos: [
-      'Apenas para validação de pagamento',
-    ],
-    popular: false,
-  },
 ]
 
 export default function Precos() {
