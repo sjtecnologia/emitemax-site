@@ -5,12 +5,13 @@ import { scryptSync, randomBytes } from 'crypto'
 
 // Função para gerar hash compatível com Werkzeug scrypt (Python/Flask)
 // Formato: scrypt:32768:8:1$salt$hash
+// Parâmetros idênticos ao Werkzeug: N=32768, r=8, p=1, dklen=64 (padrão do hashlib.scrypt)
 function generateScryptHash(password: string): string {
   const salt = randomBytes(16).toString('hex')
-  const n = 16384 // cost factor (compatível com servidores com menos memória)
+  const n = 32768 // igual ao Werkzeug (2^15)
   const r = 8     // block size
   const p = 1     // parallelization
-  const keylen = 32
+  const keylen = 64 // igual ao dklen padrão do hashlib.scrypt (64 bytes = 128 hex chars)
   const maxmem = 128 * n * r * 2 // garantir memória suficiente
 
   const derivedKey = scryptSync(password, salt, keylen, { N: n, r, p, maxmem })
