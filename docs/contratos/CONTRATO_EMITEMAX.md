@@ -774,20 +774,28 @@ d) A assinatura eletrônica produz todos os efeitos legais para o fiel cumprimen
 
 Este Contrato é redigido em **língua portuguesa** e, em caso de tradução para outros idiomas, a versão em português prevalecerá em caso de conflito ou divergência de interpretação.
 
-**XIII.16.** Contraprova:
+**XIII.16.** Contraprova — Aceite Eletrônico:
 
-Este Contrato é assinado em **02 (duas) vias** de igual forma e teor:
-a) Vias físicas (papel); ou
-b) Vias digitais (PDF assinado eletronicamente); ou
-c) Registro em plataforma de assinatura eletrônica.
+**XIII.16.1.** O presente Contrato é celebrado por meio de **aceite eletrônico** realizado pelo LICENCIADO na plataforma digital **www.emitemax.com.br**, mediante marcação de caixa de confirmação (*checkbox*) ou clique em botão de aceite na tela de contratação do plano escolhido.
 
-Ambas as vias terão a mesma validade jurídica e força probatória.
+**XIII.16.2.** O aceite eletrônico produz todos os efeitos jurídicos de uma assinatura e é válido nos termos do:
+a) **Marco Civil da Internet** (Lei nº 12.965/2014), que reconhece a validade jurídica dos contratos celebrados por meio eletrônico;
+b) **Código Civil Brasileiro** (Lei nº 10.406/2002), art. 107, que admite a liberdade de forma para a celebração de contratos;
+c) **Medida Provisória nº 2.200-2/2001** e demais normas sobre infraestrutura de chaves públicas no Brasil.
+
+**XIII.16.3.** A LICENCIANTE manterá registro eletrônico do aceite, contendo:
+a) Data e hora do aceite (*timestamp*), com fuso horário de Brasília (UTC-3);
+b) Endereço IP do dispositivo utilizado pelo LICENCIADO no momento do aceite;
+c) Identificação do plano contratado e valor da mensalidade;
+d) E-mail e dados cadastrais informados pelo LICENCIADO no ato da contratação.
+
+**XIII.16.4.** O registro eletrônico previsto nesta cláusula constitui **prova suficiente** da existência, conteúdo e autoria do aceite, para todos os fins legais e contratuais, inclusive em eventual procedimento judicial ou arbitral, dispensando qualquer outra formalidade adicional.
 
 ---
 
 ## DECLARAÇÃO FINAL
 
-**E assim, por estarem justos e contratados**, as Partes assinam o presente instrumento em 02 (duas) vias físicas de igual forma e teor, ou por meio digital ou qualquer ferramenta eletrônica que atendam os requisitos de segurança e identificação das Partes, para que produza seus jurídicos e legais efeitos.
+**E assim, por estarem justos e contratados**, as Partes formalizam o presente instrumento mediante **aceite eletrônico** realizado pelo LICENCIADO na plataforma **www.emitemax.com.br**, nos termos da Cláusula XIII.16, para que produza seus jurídicos e legais efeitos.
 
 ---
 
