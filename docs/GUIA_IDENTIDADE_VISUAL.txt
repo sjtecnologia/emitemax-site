@@ -1,0 +1,589 @@
+# Guia de Identidade Visual - EmiteMax
+
+Este documento contém todos os padrões de cores, tipografia e estilos visuais do site EmiteMax para uso em criativos para redes sociais e outros materiais de marketing.
+
+---
+
+## 🎨 Paleta de Cores Principal
+
+### Cores Primárias (Gradientes Principais)
+```css
+/* Gradiente Roxo para Índigo - Hero Section */
+background: linear-gradient(135deg, #7c3aed 0%, #9333ea 33%, #4f46e5 100%);
+/* Cores: violet-600 → purple-600 → indigo-700 */
+
+/* Gradiente Roxo para Rosa - CTA Section */
+background: linear-gradient(135deg, #4f46e5 0%, #9333ea 50%, #ec4899 100%);
+/* Cores: indigo-600 → purple-600 → pink-600 */
+
+/* Gradiente Texto Colorido - Títulos Destaque */
+background: linear-gradient(90deg, #fde047 0%, #f9a8d4 50%, #fed7aa 100%);
+/* Cores: yellow-300 → pink-300 → orange-300 */
+```
+
+**HEX das Cores Principais:**
+- Violet-600: `#7c3aed`
+- Purple-600: `#9333ea`
+- Indigo-700: `#4338ca`
+- Indigo-600: `#4f46e5`
+- Pink-600: `#ec4899`
+- Yellow-300: `#fde047`
+- Pink-300: `#f9a8d4`
+- Orange-300: `#fed7aa`
+
+---
+
+## 🌈 Paleta de Cores Secundárias
+
+### Cores de Features/Cards
+```css
+/* Amarelo para Laranja - Emissão Rápida */
+from-yellow-400 to-orange-500
+HEX: #facc15 → #f97316
+
+/* Verde para Esmeralda - Segurança */
+from-green-400 to-emerald-500
+HEX: #4ade80 → #10b981
+
+/* Roxo para Rosa - IA/NCM */
+from-purple-400 to-pink-500
+HEX: #c084fc → #ec4899
+
+/* Azul para Ciano - Multi-usuários */
+from-blue-400 to-cyan-500
+HEX: #60a5fa → #06b6d4
+
+/* Índigo para Roxo - Relatórios */
+from-indigo-400 to-purple-500
+HEX: #818cf8 → #a855f7
+
+/* Rosa para Vermelho - Suporte 24/7 */
+from-pink-400 to-red-500
+HEX: #f472b6 → #ef4444
+```
+
+### Cores de Acentuação (Blobs Animados)
+```css
+/* Rosa - Blob 1 */
+pink-500: #ec4899
+
+/* Amarelo - Blob 2 */
+yellow-400: #facc15
+
+/* Azul - Blob 3 */
+blue-400: #60a5fa
+
+/* Amarelo Claro - Blob CTA */
+yellow-400: #facc15
+
+/* Rosa Claro - Blob CTA */
+pink-400: #f472b6
+```
+
+---
+
+## 📝 Tipografia
+
+### Fontes
+```css
+/* Fonte Principal */
+font-family: 'Inter', sans-serif;
+```
+
+### Tamanhos de Títulos
+```css
+/* Hero Title - Desktop */
+font-size: 4.5rem; /* 72px */
+font-weight: 900; /* Black */
+line-height: 1.2;
+
+/* Hero Title - Mobile */
+font-size: 3.75rem; /* 60px */
+font-weight: 900;
+line-height: 1.2;
+
+/* Section Titles */
+font-size: 3.75rem; /* 60px - Desktop */
+font-size: 3rem; /* 48px - Mobile */
+font-weight: 900;
+
+/* Card Titles */
+font-size: 1.5rem; /* 24px */
+font-weight: 700; /* Bold */
+
+/* Body Text */
+font-size: 1.25rem; /* 20px */
+font-weight: 400;
+line-height: 1.75;
+```
+
+---
+
+## 🎭 Cores de Texto
+
+### Texto Principal
+```css
+/* Branco - Hero Sections */
+color: #ffffff;
+
+/* Cinza Escuro - Títulos */
+color: #111827; /* gray-900 */
+
+/* Cinza Médio - Corpo de Texto */
+color: #4b5563; /* gray-600 */
+
+/* Cinza Claro - Texto Secundário */
+color: #9ca3af; /* gray-400 */
+
+/* Roxo/Rosa Claro - Texto sobre fundo escuro */
+color: #e9d5ff; /* purple-100 */
+```
+
+---
+
+## 🔲 Cores de Background
+
+### Backgrounds Principais
+```css
+/* Branco - Cards e Seções Claras */
+background-color: #ffffff;
+
+/* Cinza Escuro - Footer */
+background-color: #111827; /* gray-900 */
+
+/* Cinza Claro - Background Alternativo */
+background-color: #f9fafb; /* gray-50 */
+```
+
+---
+
+## ✨ Efeitos e Sombras
+
+### Sombras
+```css
+/* Sombra Suave - Cards */
+box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+
+/* Sombra Elevada - Cards Hover */
+box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+
+/* Sombra Colorida - Botões */
+box-shadow: 0 20px 25px -5px rgba(249, 115, 22, 0.5); /* orange-500 */
+```
+
+### Blur e Transparências
+```css
+/* Background Blur - Tags e Badges */
+backdrop-filter: blur(12px);
+background-color: rgba(255, 255, 255, 0.2);
+
+/* Blur Forte - Blobs Animados */
+filter: blur(64px); /* blur-3xl */
+opacity: 0.3;
+
+/* Blur Extra - Blobs Grandes */
+filter: blur(96px); /* blur-xl */
+opacity: 0.2;
+```
+
+---
+
+## 🎬 Animações
+
+### Animações Principais
+```css
+/* Blob Animation - Movimento Orgânico */
+@keyframes blob {
+  0%, 100% { 
+    transform: translate(0, 0) scale(1); 
+  }
+  33% { 
+    transform: translate(30px, -50px) scale(1.1); 
+  }
+  66% { 
+    transform: translate(-20px, 20px) scale(0.9); 
+  }
+}
+animation: blob 7s infinite;
+
+/* Float Animation - Flutuação Suave */
+@keyframes float {
+  0%, 100% { 
+    transform: translateY(0px); 
+  }
+  50% { 
+    transform: translateY(-20px); 
+  }
+}
+animation: float 3s ease-in-out infinite;
+
+/* Gradient Animation - Gradiente Animado */
+@keyframes gradient {
+  0%, 100% { 
+    background-position: 0% 50%; 
+  }
+  50% { 
+    background-position: 100% 50%; 
+  }
+}
+background-size: 200% 200%;
+animation: gradient 3s ease infinite;
+
+/* Pulse - Piscar Suave */
+animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+```
+
+### Transições
+```css
+/* Transição Suave - Todos Elementos */
+transition: all 0.3s ease-out;
+
+/* Hover Transform - Cards */
+transform: translateY(-8px);
+transition: transform 0.3s ease-out;
+
+/* Scale Hover - Botões */
+transform: scale(1.1);
+transition: transform 0.3s ease-out;
+```
+
+---
+
+## 🎨 Botões e CTAs
+
+### Botão Primário - Amarelo/Laranja
+```css
+/* Estado Normal */
+background: linear-gradient(90deg, #fde047 0%, #fb923c 100%); /* yellow-300 to orange-400 */
+color: #6b21a8; /* purple-700 */
+font-weight: 900;
+padding: 1.5rem 3rem;
+border-radius: 1rem;
+box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+
+/* Estado Hover */
+transform: scale(1.1);
+box-shadow: 0 20px 25px -5px rgba(249, 115, 22, 0.5);
+```
+
+### Botão Secundário - Transparente com Borda
+```css
+/* Estado Normal */
+background: rgba(255, 255, 255, 0.1);
+backdrop-filter: blur(12px);
+border: 2px solid rgba(255, 255, 255, 0.3);
+color: #ffffff;
+font-weight: 700;
+padding: 1.5rem 3rem;
+border-radius: 1rem;
+
+/* Estado Hover */
+background: rgba(255, 255, 255, 0.2);
+```
+
+### Link/Botão Header
+```css
+/* Estado Normal */
+color: #4b5563; /* gray-700 */
+font-weight: 400;
+
+/* Estado Hover */
+color: #2563eb; /* blue-600 */
+transition: color 0.3s ease-out;
+```
+
+---
+
+## 📱 Cards de Features
+
+### Estrutura do Card
+```css
+/* Container do Card */
+background: #ffffff;
+padding: 2rem;
+border-radius: 1.5rem;
+border: 1px solid #f3f4f6; /* gray-100 */
+box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+
+/* Hover */
+transform: translateY(-8px);
+box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+
+/* Glow Effect - Background do Card */
+position: absolute;
+inset: 0;
+background: linear-gradient(90deg, #facc15 0%, #f97316 100%);
+border-radius: 1.5rem;
+filter: blur(40px);
+opacity: 0.3;
+
+/* Hover Glow */
+opacity: 0.6;
+```
+
+### Ícone do Card
+```css
+/* Container do Ícone */
+width: 4rem;
+height: 4rem;
+border-radius: 1rem;
+background: linear-gradient(135deg, #facc15 0%, #f97316 100%);
+box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+
+/* Ícone SVG */
+color: #ffffff;
+width: 2rem;
+height: 2rem;
+```
+
+---
+
+## 🌟 Elementos Especiais
+
+### Badge/Tag com Ícone
+```css
+/* Container */
+background: rgba(255, 255, 255, 0.2);
+backdrop-filter: blur(12px);
+padding: 0.625rem 1.25rem;
+border-radius: 9999px;
+border: 1px solid rgba(255, 255, 255, 0.3);
+box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+
+/* Texto */
+color: #ffffff;
+font-weight: 600;
+font-size: 0.875rem;
+
+/* Ícone */
+color: #fde047; /* yellow-300 */
+width: 1.25rem;
+height: 1.25rem;
+animation: pulse 2s infinite;
+```
+
+### Scrollbar Customizada
+```css
+/* Largura da Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+/* Track da Scrollbar */
+::-webkit-scrollbar-track {
+  background: #f1f5f9; /* slate-100 */
+  border-radius: 10px;
+}
+
+/* Thumb da Scrollbar */
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #3b82f6 0%, #8b5cf6 100%); /* blue-500 to purple-500 */
+  border-radius: 10px;
+}
+
+/* Hover Thumb */
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #2563eb 0%, #7c3aed 100%); /* blue-600 to purple-600 */
+}
+```
+
+---
+
+## 📊 Uso de Cores por Emoji
+
+### Emojis com Cores Específicas
+```css
+✅ green-500: #22c55e
+❌ red-500: #ef4444
+📋 blue-500: #3b82f6
+💰 yellow-500: #eab308
+💳 purple-500: #a855f7
+📌 red-500: #ef4444
+🎯 orange-500: #f97316
+🌐 blue-500: #3b82f6
+📧 blue-500: #3b82f6
+💬 green-500: #22c55e
+📱 purple-500: #a855f7
+```
+
+---
+
+## 🎯 Exemplos Práticos para Criativos
+
+### Post de Instagram - Dimensões 1080x1080px
+
+**Background:**
+```css
+background: linear-gradient(135deg, #7c3aed 0%, #9333ea 50%, #4f46e5 100%);
+```
+
+**Texto Principal:**
+```css
+color: #ffffff;
+font-size: 72px;
+font-weight: 900;
+```
+
+**Texto Destaque com Gradiente:**
+```css
+background: linear-gradient(90deg, #fde047 0%, #fed7aa 100%);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+```
+
+**Elementos Decorativos (Blobs):**
+```css
+/* Blob 1 */
+background: #ec4899;
+filter: blur(80px);
+opacity: 0.4;
+
+/* Blob 2 */
+background: #facc15;
+filter: blur(100px);
+opacity: 0.3;
+```
+
+---
+
+### Stories - Dimensões 1080x1920px
+
+**Background:**
+```css
+background: linear-gradient(180deg, #4f46e5 0%, #9333ea 50%, #ec4899 100%);
+```
+
+**Badge Superior:**
+```css
+background: rgba(255, 255, 255, 0.2);
+backdrop-filter: blur(12px);
+border: 1px solid rgba(255, 255, 255, 0.3);
+padding: 12px 24px;
+border-radius: 50px;
+```
+
+**CTA Button:**
+```css
+background: linear-gradient(90deg, #fde047 0%, #fb923c 100%);
+color: #6b21a8;
+font-weight: 900;
+padding: 20px 40px;
+border-radius: 16px;
+```
+
+---
+
+### Banner Facebook - Dimensões 1200x628px
+
+**Background Principal:**
+```css
+background: linear-gradient(135deg, #7c3aed 0%, #4f46e5 100%);
+```
+
+**Card de Feature:**
+```css
+background: #ffffff;
+padding: 32px;
+border-radius: 24px;
+box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
+```
+
+**Ícone com Gradiente:**
+```css
+background: linear-gradient(135deg, #facc15 0%, #f97316 100%);
+width: 64px;
+height: 64px;
+border-radius: 16px;
+```
+
+---
+
+## 🎨 Tabela de Referência Rápida - Cores HEX
+
+| Nome Tailwind | Código HEX | Uso Principal |
+|--------------|------------|---------------|
+| violet-600 | #7c3aed | Gradiente hero principal |
+| purple-600 | #9333ea | Gradiente hero/CTA |
+| purple-700 | #6b21a8 | Texto de botões |
+| indigo-600 | #4f46e5 | Gradiente hero/CTA |
+| indigo-700 | #4338ca | Hero background |
+| pink-600 | #ec4899 | Gradiente CTA, blob |
+| pink-500 | #ec4899 | Feature cards, blob |
+| pink-400 | #f472b6 | Blob animado |
+| pink-300 | #f9a8d4 | Gradiente texto |
+| yellow-300 | #fde047 | Gradiente texto, badges |
+| yellow-400 | #facc15 | Features, blobs |
+| yellow-500 | #eab308 | Emojis, acentos |
+| orange-300 | #fed7aa | Gradiente texto |
+| orange-400 | #fb923c | Botões CTA |
+| orange-500 | #f97316 | Features, emojis |
+| blue-400 | #60a5fa | Features, blob |
+| blue-500 | #3b82f6 | Features, emojis |
+| blue-600 | #2563eb | Links hover |
+| green-400 | #4ade80 | Feature card |
+| green-500 | #22c55e | Emojis verde |
+| emerald-500 | #10b981 | Feature card |
+| red-500 | #ef4444 | Emojis vermelho |
+| gray-50 | #f9fafb | Background claro |
+| gray-100 | #f3f4f6 | Bordas |
+| gray-400 | #9ca3af | Texto secundário |
+| gray-600 | #4b5563 | Texto corpo |
+| gray-700 | #374151 | Links |
+| gray-900 | #111827 | Texto títulos, footer |
+| white | #ffffff | Texto hero, cards |
+
+---
+
+## 💡 Dicas para Uso em Prompts de IA
+
+Ao criar prompts para ferramentas de design (Midjourney, DALL-E, etc.), use estas descrições:
+
+### Cores
+- **"vibrant purple-to-indigo gradient background"** (fundo hero)
+- **"glowing pink and yellow organic blobs with blur effect"** (elementos decorativos)
+- **"yellow-to-orange gradient button with purple text"** (CTA)
+- **"white frosted glass effect with subtle border"** (badges)
+
+### Estilo
+- **"modern, minimalist, tech-forward design"**
+- **"playful blob animations in the background"**
+- **"clean white cards with colorful gradient glows"**
+- **"bold black typography with vibrant gradient accents"**
+
+### Elementos
+- **"rounded corners (24px radius)"**
+- **"soft shadows with depth"**
+- **"icon in gradient circle"**
+- **"backdrop blur glass morphism effect"**
+
+---
+
+## 📋 Checklist para Criativos
+
+Use este checklist ao criar materiais para redes sociais:
+
+- [ ] ✅ Usar gradiente roxo/índigo para backgrounds principais
+- [ ] ✅ Adicionar blobs coloridos e desfocados para profundidade
+- [ ] ✅ Texto principal em branco ou preto (gray-900) 
+- [ ] ✅ Destaques em gradiente amarelo/rosa/laranja
+- [ ] ✅ Botões CTA em amarelo/laranja com texto roxo escuro
+- [ ] ✅ Fonte Inter em todas as peças
+- [ ] ✅ Usar sombras suaves para depth
+- [ ] ✅ Bordas arredondadas (16-24px)
+- [ ] ✅ Ícones em círculos com gradientes coloridos
+- [ ] ✅ Badge/tag com efeito de vidro fosco
+
+---
+
+## 📞 Contato
+
+Para mais informações sobre a identidade visual do EmiteMax, consulte os arquivos:
+- `/app/globals.css` - Estilos globais e animações
+- `/tailwind.config.ts` - Configuração do Tailwind
+- `/app/page.tsx` - Implementação prática dos componentes
+
+---
+
+**Última atualização:** Fevereiro 2026  
+**Versão:** 1.0

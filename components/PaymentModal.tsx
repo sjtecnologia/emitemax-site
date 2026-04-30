@@ -192,6 +192,9 @@ export default function PaymentModal({ isOpen, onClose, plano }: CheckoutModalPr
 
   const formatPhone = (value: string) => {
     const numbers = value.replace(/\D/g, '')
+    if (numbers.length === 10) {
+      return numbers.replace(/(\d{2})(\d{4})(\d{4})/, '($1) $2-$3')
+    }
     return numbers.replace(/(\d{2})(\d{5})(\d{4})/, '($1) $2-$3')
   }
 
@@ -210,7 +213,7 @@ export default function PaymentModal({ isOpen, onClose, plano }: CheckoutModalPr
            formData.razaoSocial.trim() !== '' &&
            formData.email.trim() !== '' &&
            /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email) &&
-           formData.phone.replace(/\D/g, '').length === 11 &&
+           formData.phone.replace(/\D/g, '').length >= 10 &&
            formData.senha.trim() !== '' &&
            senhaRegex.test(formData.senha) &&
            formData.confirmarSenha.trim() !== '' &&
@@ -655,7 +658,7 @@ export default function PaymentModal({ isOpen, onClose, plano }: CheckoutModalPr
                   }}
                   required
                   maxLength={15}
-                  placeholder="(11) 99999-9999"
+                  placeholder="(11) 99999-9999 ou (11) 3333-4444"
                   className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500"
                 />
               </div>

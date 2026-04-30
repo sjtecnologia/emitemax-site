@@ -24,14 +24,11 @@
 
 a) Emitir Notas Fiscais Eletrônicas (NFe) e Notas Fiscais de Consumidor Eletrônicas (NFCe);
 b) Cadastrar e gerenciar produtos, serviços, clientes e fornecedores;
-c) Calcular impostos automaticamente (ICMS, IPI, PIS, COFINS, ISS, IBS/CBS);
-d) Enviar NFe/NFCe para SEFAZ com certificação digital;
-e) Cancelar e inutilizar notas fiscais conforme legislação vigente;
-f) Gerar relatórios fiscais e gerenciais;
-g) Enviar notas fiscais por email aos clientes;
-h) Consultar status de notas fiscais emitidas;
-i) Sugerir NCM (Nomenclatura Comum do Mercosul) via Inteligência Artificial;
-j) Realizar cálculo de IBS/CBS para empresas optantes pelo Simples Nacional (CRT=3).
+c) Enviar NFe/NFCe para SEFAZ com certificação digital;
+d) Cancelar e inutilizar notas fiscais conforme legislação vigente;
+e) Enviar notas fiscais por email aos clientes;
+f) Consultar status de notas fiscais emitidas;
+g) Sugerir NCM (Nomenclatura Comum do Mercosul) via Inteligência Artificial.
 
 **II.1.2.** Por meio da prestação dos serviços, a LICENCIANTE realizará:
 
@@ -42,7 +39,6 @@ d) Manual de utilização do Software em formato digital;
 e) Suporte técnico via email e sistema de tickets;
 f) Atualizações do sistema conforme alterações na legislação fiscal brasileira;
 g) Backup automático diário dos dados do LICENCIADO;
-h) Relatórios mensais de notas fiscais emitidas.
 
 **II.2.** A LICENCIADA será única e exclusivamente responsável pelo Cadastro dos Produtos, Serviços, Clientes, Fornecedores e demais informações necessárias para emissão das Notas Fiscais no Software ("Cadastro").
 
@@ -115,7 +111,6 @@ h) Paralisações, greves ou outras interrupções nos serviços governamentais.
 - Envio por email
 - Suporte online
 - IA Sugestão de NCM
-- Cálculo IBS/CBS (CRT=3)
 
 ### PLANO INTERMEDIÁRIO - R$ 70,00/mês
 - Limite: 100 NFe/NFCe por mês
@@ -125,7 +120,6 @@ h) Paralisações, greves ou outras interrupções nos serviços governamentais.
 - Envio por email
 - Suporte online
 - IA Sugestão de NCM
-- Cálculo IBS/CBS (CRT=3)
 
 ### PLANO PROFISSIONAL - R$ 80,00/mês
 - Limite: 250 NFe/NFCe por mês
@@ -135,8 +129,6 @@ h) Paralisações, greves ou outras interrupções nos serviços governamentais.
 - Envio por email
 - Suporte online
 - IA Sugestão de NCM
-- Cálculo IBS/CBS (CRT=3)
-- Relatórios avançados
 
 ### PLANO EMPRESARIAL - R$ 140,00/mês
 - Limite: 500 NFe/NFCe por mês
@@ -146,8 +138,6 @@ h) Paralisações, greves ou outras interrupções nos serviços governamentais.
 - Envio por email
 - Suporte prioritário
 - IA Sugestão de NCM
-- Cálculo IBS/CBS (CRT=3)
-- Relatórios avançados
 - API de integração
 
 ### PLANO ILIMITADO - R$ 300,00/mês
@@ -158,8 +148,6 @@ h) Paralisações, greves ou outras interrupções nos serviços governamentais.
 - Envio por email
 - Suporte prioritário 24/7
 - IA Sugestão de NCM
-- Cálculo IBS/CBS (CRT=3)
-- Relatórios avançados
 - API de integração
 - Gerente de conta dedicado
 
@@ -192,7 +180,6 @@ b) **Downgrade (plano inferior):** Efeito no próximo ciclo de cobrança.
 
 a) Nota Fiscal de prestação de serviços referente à mensalidade do plano contratado;
 b) Boleto bancário ou link de pagamento (se aplicável);
-c) Relatório de notas fiscais emitidas no mês anterior pelo sistema.
 
 **IV.2.** O pagamento da mensalidade deverá ser realizado até o dia 10 (dez) de cada mês, sendo que:
 
@@ -258,9 +245,8 @@ c) Prestar suporte técnico nos dias úteis, das 9h às 18h (horário de Brasíl
 d) Manter a segurança e confidencialidade dos dados da LICENCIADA;
 e) Realizar backup diário automático de todos os dados do sistema;
 f) Notificar a LICENCIADA sobre manutenções programadas com antecedência;
-g) Fornecer relatórios mensais de notas fiscais emitidas;
-h) Garantir integração funcional com os servidores da SEFAZ;
-i) Disponibilizar atualizações e melhorias do sistema sem custo adicional.
+g) Garantir integração funcional com os servidores da SEFAZ;
+h) Disponibilizar atualizações e melhorias do sistema sem custo adicional.
 
 ---
 
@@ -559,7 +545,7 @@ a) Emitir Nota Fiscal de Serviços referente à prestação do serviço de licen
 b) Manter regularidade fiscal e tributária de sua própria empresa;
 c) Recolher todos os tributos incidentes sobre a receita auferida com o licenciamento;
 d) Atualizar o sistema conforme alterações na legislação fiscal brasileira;
-e) Garantir que o sistema calcule corretamente os tributos conforme parametrizações da LICENCIADA;
+e) Garantir o correto processamento das informações fiscais conforme as parametrizações inseridas pela LICENCIADA;
 f) Fornecer suporte técnico relacionado a questões operacionais do sistema.
 
 **XII.4.** Isenção de Responsabilidade da LICENCIANTE:
