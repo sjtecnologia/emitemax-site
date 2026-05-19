@@ -5,17 +5,39 @@ import { Users, Award, Code, TrendingUp, Shield, Zap, HeartHandshake, Target } f
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Sobre',
+  title: 'Sobre o EmiteMax | História e Missão',
   description:
-    'Conheça a história do EmiteMax: parceria entre tradição contábil e inovação tecnológica para emissão de NFe com IA.',
+    'Conheça o EmiteMax: parceria entre um escritório contábil com 70+ anos de tradição e especialistas em desenvolvimento de sistemas. Missão de simplificar a emissão de NFe no Brasil.',
+  keywords: [
+    'sobre EmiteMax',
+    'história EmiteMax',
+    'quem somos',
+    'empresa NFe',
+    'sistema fiscal brasileiro',
+    'missão EmiteMax',
+    'equipe EmiteMax',
+  ],
   alternates: {
-    canonical: '/sobre/',
+    canonical: 'https://emitemax.com.br/sobre/',
   },
   openGraph: {
-    url: '/sobre/',
-    title: 'Sobre | EmiteMax',
+    url: 'https://emitemax.com.br/sobre/',
+    title: 'Sobre o EmiteMax | História e Missão',
     description:
-      'Conheça a história do EmiteMax: parceria entre tradição contábil e inovação tecnológica para emissão de NFe com IA.',
+      'Conheça o EmiteMax: parceria entre tradição contábil de 70+ anos e expertise em desenvolvimento de sistemas para emissão de NFe com IA.',
+    images: [{
+      url: '/opengraph-image',
+      width: 1200,
+      height: 630,
+      alt: 'Sobre o EmiteMax',
+    }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Sobre o EmiteMax | História e Missão',
+    description:
+      'Parceria entre tradição contábil de 70+ anos e inovação tecnológica para emissão de NFe com IA.',
+    images: ['/twitter-image'],
   },
 }
 

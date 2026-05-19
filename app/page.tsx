@@ -6,17 +6,44 @@ import Footer from '@/components/Footer'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Emissão de NFe com Inteligência Artificial',
+  title: 'Emissão de NFe com Inteligência Artificial | Sistema Completo',
   description:
-    'Sistema completo para emissão de NFe, NFCe e NFSe com sugestão automática de NCM por Inteligência Artificial. Teste grátis por 7 dias.',
+    'Emita NFe e NFCe com Inteligência Artificial que sugere o NCM automaticamente. Sistema 100% web, certificado A1/A3, IBS/CBS (LC 214/2025). Teste grátis por 7 dias, sem fidelidade.',
+  keywords: [
+    'emissão NFe',
+    'Nota Fiscal Eletrônica',
+    'NFe online',
+    'NFCe',
+    'NCM automático',
+    'IA para nota fiscal',
+    'sistema NFe',
+    'emitir nota fiscal',
+    'IBS CBS',
+    'reforma tributária NFe',
+    'EmiteMax',
+    'nota fiscal inteligência artificial',
+  ],
   alternates: {
-    canonical: '/',
+    canonical: 'https://emitemax.com.br/',
   },
   openGraph: {
-    url: '/',
+    url: 'https://emitemax.com.br/',
     title: 'EmiteMax - Emissão de NFe com Inteligência Artificial',
     description:
-      'Sistema completo para emissão de NFe, NFCe e NFSe com sugestão automática de NCM por Inteligência Artificial. Teste grátis por 7 dias.',
+      'Emita NFe e NFCe com IA que sugere NCM automaticamente. Sistema completo, 100% web, IBS/CBS. Teste grátis 7 dias.',
+    images: [{
+      url: '/opengraph-image',
+      width: 1200,
+      height: 630,
+      alt: 'EmiteMax - Sistema de Emissão de NFe com Inteligência Artificial',
+    }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'EmiteMax - Emissão de NFe com IA',
+    description:
+      'Emita NFe e NFCe com IA que sugere NCM automaticamente. Teste grátis por 7 dias.',
+    images: ['/twitter-image'],
   },
 }
 

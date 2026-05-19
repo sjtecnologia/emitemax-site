@@ -1,0 +1,67 @@
+# EmiteMax
+
+> Sistema completo para emissão de Notas Fiscais Eletrônicas (NFe e NFCe) com Inteligência Artificial que sugere o código NCM automaticamente.
+
+## O que é o EmiteMax
+
+O EmiteMax é uma plataforma SaaS brasileira, 100% web, desenvolvida para simplificar a emissão de Notas Fiscais Eletrônicas. O sistema combina mais de 70 anos de tradição contábil de um escritório parceiro com mais de 30 anos de experiência em desenvolvimento de software.
+
+## Principais funcionalidades
+
+- **Emissão de NFe** (Nota Fiscal Eletrônica, modelo 55) e **NFCe** (Nota Fiscal de Consumidor Eletrônica, modelo 65)
+- **Sugestão automática de NCM por IA**: Inteligência Artificial treinada para identificar o código NCM correto dos produtos
+- **IBS e CBS (LC 214/2025)**: cálculo automático dos novos tributos da reforma tributária brasileira para CRT 3
+- **Certificados digitais A1 e A3**: suporte completo para ambos os formatos
+- **Envio automático por e-mail**: XML e DANFE enviados ao destinatário após autorização da SEFAZ
+- **Relatórios e dashboard**: acompanhamento em tempo real das emissões
+- **API de integração**: integração com ERP e sistemas de gestão via API REST
+- **Multi-empresas e multi-usuários**: gerenciamento de múltiplas empresas e perfis de acesso
+- **Armazenamento seguro**: XMLs e DANFEs armazenados com backup automático diário
+- **Conformidade com LGPD**: proteção de dados conforme a legislação brasileira
+
+## Planos e preços
+
+| Plano | Preço | NFe/mês | Usuários | Empresas |
+|-------|-------|---------|----------|---------|
+| Básico | R$ 60/mês | 50 | 1 | 1 |
+| Intermediário | R$ 70/mês | 100 | 2 | 2 |
+| Profissional | R$ 80/mês | 250 | 3 | 3 |
+| Empresarial | R$ 140/mês | 500 | 5 | 5 |
+| Ilimitado | R$ 300/mês | Ilimitadas | 10+ | Ilimitadas |
+
+Todos os planos incluem 7 dias grátis. NFe excedente: R$ 2,00 por nota adicional. Cancele quando quiser, sem fidelidade.
+
+## Segurança e conformidade
+
+- Criptografia SSL/TLS e certificados digitais protegidos
+- 99,9% de disponibilidade (SLA)
+- Conformidade total com a SEFAZ (Secretaria da Fazenda)
+- Conformidade com a LGPD (Lei Geral de Proteção de Dados — Lei 13.709/2018)
+- Atualizado conforme a Lei Complementar 214/2025 (reforma tributária)
+
+## Tecnologia
+
+- Plataforma web responsiva (desktop, tablet e smartphone)
+- Infraestrutura em nuvem (AWS) com alta disponibilidade
+- Sem instalação necessária — acesso direto pelo navegador
+- Atualizações automáticas com as últimas mudanças da legislação fiscal
+
+## Sobre a empresa
+
+O EmiteMax é resultado da parceria entre:
+- Um escritório de contabilidade com mais de 70 anos de tradição em São Paulo
+- Uma empresa com mais de 30 anos de experiência em desenvolvimento de sistemas e aplicativos móveis
+
+Juntos, criaram uma solução que entende as reais necessidades dos contadores e empresários brasileiros.
+
+## Links importantes
+
+- Site: https://emitemax.com.br/
+- Recursos: https://emitemax.com.br/recursos/
+- Planos e preços: https://emitemax.com.br/precos/
+- Sobre: https://emitemax.com.br/sobre/
+- Contato: https://emitemax.com.br/contato/
+- Termos de Uso: https://emitemax.com.br/termos/
+- Política de Privacidade: https://emitemax.com.br/privacidade/
+- Sistema (login): https://api.emitemax.com.br/auth/login
+- Cadastro: https://emitemax.com.br/cadastro/

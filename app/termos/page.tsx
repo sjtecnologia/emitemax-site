@@ -4,15 +4,21 @@ import Footer from '@/components/Footer'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Termos de Uso',
-  description: 'Leia os Termos de Uso da plataforma EmiteMax.',
+  title: 'Termos de Uso | EmiteMax',
+  description:
+    'Leia os Termos de Uso da plataforma EmiteMax. Saiba seus direitos e obrigações ao utilizar nosso sistema de emissão de NFe e NFCe.',
+  robots: {
+    index: true,
+    follow: true,
+  },
   alternates: {
-    canonical: '/termos/',
+    canonical: 'https://emitemax.com.br/termos/',
   },
   openGraph: {
-    url: '/termos/',
+    url: 'https://emitemax.com.br/termos/',
     title: 'Termos de Uso | EmiteMax',
-    description: 'Leia os Termos de Uso da plataforma EmiteMax.',
+    description:
+      'Leia os Termos de Uso da plataforma EmiteMax. Direitos e obrigações ao utilizar o sistema de emissão de NFe.',
   },
 }
 

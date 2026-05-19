@@ -2,5 +2,53 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
+# ——————————————————————————————
+# Crawlers de IA — permitidos (conteúdo público)
+# ——————————————————————————————
+
+# OpenAI (ChatGPT)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Google (Gemini / AI Overviews)
+User-agent: Google-Extended
+Allow: /
+
+# Anthropic (Claude)
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+
+# Apple Intelligence
+User-agent: Applebot-Extended
+Allow: /
+
+# Cohere
+User-agent: cohere-ai
+Allow: /
+
+# Meta AI
+User-agent: Meta-ExternalAgent
+Allow: /
+
+# You.com
+User-agent: YouBot
+Allow: /
+
+# Common Crawl (datasets para LLMs)
+User-agent: CCBot
+Allow: /
+
+# ——————————————————————————————
 # Sitemap XML
+# ——————————————————————————————
 Sitemap: https://emitemax.com.br/sitemap.xml

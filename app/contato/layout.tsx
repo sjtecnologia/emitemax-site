@@ -1,18 +1,26 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Contato',
+  title: 'Contato | Fale com o Time EmiteMax',
   description:
-    'Fale com o time EmiteMax. Tire dúvidas sobre emissão de NFe/NFCe, integração e planos.',
-  keywords: ['contato EmiteMax', 'suporte NFe', 'falar com EmiteMax', 'dúvidas NFe', 'ajuda NFe'],
+    'Entre em contato com o time EmiteMax. Tire dúvidas sobre emissão de NFe/NFCe, integração via API, planos e suporte técnico especializado.',
+  keywords: [
+    'contato EmiteMax',
+    'suporte NFe',
+    'falar com EmiteMax',
+    'dúvidas emissão NFe',
+    'ajuda nota fiscal',
+    'suporte técnico NFe',
+    'atendimento EmiteMax',
+  ],
   alternates: {
-    canonical: '/contato/',
+    canonical: 'https://emitemax.com.br/contato/',
   },
   openGraph: {
-    url: '/contato/',
-    title: 'Contato | EmiteMax',
+    url: 'https://emitemax.com.br/contato/',
+    title: 'Contato | EmiteMax — Fale com Nossa Equipe',
     description:
-      'Fale com o time EmiteMax. Tire dúvidas sobre emissão de NFe/NFCe, integração e planos.',
+      'Entre em contato com o time EmiteMax. Suporte especializado em emissão de NFe, integração e planos.',
     images: [{
       url: '/opengraph-image',
       width: 1200,

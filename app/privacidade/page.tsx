@@ -4,17 +4,23 @@ import Footer from '@/components/Footer'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Política de Privacidade',
+  title: 'Política de Privacidade | EmiteMax',
   description:
-    'Entenda como o EmiteMax coleta, usa e protege seus dados em conformidade com a LGPD.',
+    'Saiba como o EmiteMax coleta, usa e protege seus dados pessoais em conformidade com a Lei Geral de Proteção de Dados (LGPD — Lei 13.709/2018).',
+  keywords: [
+    'política de privacidade EmiteMax',
+    'LGPD',
+    'proteção de dados NFe',
+    'privacidade sistema fiscal',
+  ],
   alternates: {
-    canonical: '/privacidade/',
+    canonical: 'https://emitemax.com.br/privacidade/',
   },
   openGraph: {
-    url: '/privacidade/',
+    url: 'https://emitemax.com.br/privacidade/',
     title: 'Política de Privacidade | EmiteMax',
     description:
-      'Entenda como o EmiteMax coleta, usa e protege seus dados em conformidade com a LGPD.',
+      'Como o EmiteMax coleta, usa e protege seus dados em conformidade com a LGPD.',
   },
 }
 

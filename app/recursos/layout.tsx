@@ -1,18 +1,29 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Recursos',
+  title: 'Recursos | Funcionalidades Completas para Emissão de NFe',
   description:
-    'Conheça os recursos do EmiteMax para emitir NFe/NFCe com rapidez, segurança e automação — incluindo sugestão de NCM por IA.',
-  keywords: ['recursos NFe', 'funcionalidades NFe', 'emissão rápida', 'segurança NFe', 'IA para NCM', 'relatórios NFe', 'multi-empresas'],
+    'Conheça todos os recursos do EmiteMax: emissão de NFe em segundos, sugestão automática de NCM por IA, certificado A1/A3, IBS/CBS, multi-empresas, API para ERP, relatórios e suporte especializado.',
+  keywords: [
+    'recursos emissão NFe',
+    'funcionalidades NFe',
+    'sugestão NCM automática',
+    'certificado digital NFe',
+    'API NFe integração ERP',
+    'relatórios NFe',
+    'multi-empresas NFe',
+    'IBS CBS nota fiscal',
+    'emissão rápida NFe',
+    'NFe na nuvem',
+  ],
   alternates: {
-    canonical: '/recursos/',
+    canonical: 'https://emitemax.com.br/recursos/',
   },
   openGraph: {
-    url: '/recursos/',
-    title: 'Recursos | EmiteMax',
+    url: 'https://emitemax.com.br/recursos/',
+    title: 'Recursos | EmiteMax — Funcionalidades Completas para NFe',
     description:
-      'Conheça os recursos do EmiteMax para emitir NFe/NFCe com rapidez, segurança e automação — incluindo sugestão de NCM por IA.',
+      'NFe em segundos, IA para NCM, IBS/CBS automático, certificado A1/A3, API para ERP. Conheça tudo que o EmiteMax oferece.',
     images: [{
       url: '/opengraph-image',
       width: 1200,
