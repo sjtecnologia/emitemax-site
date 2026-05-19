@@ -1,5 +1,6 @@
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
+import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd'
 import { Users, Award, Code, TrendingUp, Shield, Zap, HeartHandshake, Target } from 'lucide-react'
 
 import type { Metadata } from 'next'
@@ -19,6 +20,10 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: 'https://emitemax.com.br/sobre/',
+    languages: {
+      'pt-BR': 'https://emitemax.com.br/sobre/',
+      'x-default': 'https://emitemax.com.br/sobre/',
+    },
   },
   openGraph: {
     url: 'https://emitemax.com.br/sobre/',
@@ -44,6 +49,7 @@ export const metadata: Metadata = {
 export default function Sobre() {
   return (
     <div className="min-h-screen bg-gray-50">
+      <BreadcrumbJsonLd items={[{ name: 'Sobre', url: 'https://emitemax.com.br/sobre/' }]} />
       <Header />
 
       {/* Hero Section */}

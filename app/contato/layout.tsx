@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd'
 
 export const metadata: Metadata = {
   title: 'Contato | Fale com o Time EmiteMax',
@@ -15,6 +16,10 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: 'https://emitemax.com.br/contato/',
+    languages: {
+      'pt-BR': 'https://emitemax.com.br/contato/',
+      'x-default': 'https://emitemax.com.br/contato/',
+    },
   },
   openGraph: {
     url: 'https://emitemax.com.br/contato/',
@@ -41,5 +46,10 @@ export default function ContatoLayout({
 }: {
   children: React.ReactNode
 }) {
-  return children
+  return (
+    <>
+      <BreadcrumbJsonLd items={[{ name: 'Contato', url: 'https://emitemax.com.br/contato/' }]} />
+      {children}
+    </>
+  )
 }

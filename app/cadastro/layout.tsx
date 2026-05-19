@@ -1,17 +1,17 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Cadastro',
+  title: 'Criar Conta | Teste Grátis por 7 Dias',
   description:
-    'Crie sua conta no EmiteMax e teste grátis por 7 dias. Emita NFe/NFCe com automações e sugestão de NCM por IA.',
+    'Crie sua conta no EmiteMax e teste grátis por 7 dias. Emita NFe e NFCe com IA que sugere NCM automaticamente. Sem cartão de crédito.',
   alternates: {
-    canonical: '/cadastro/',
+    canonical: 'https://emitemax.com.br/cadastro/',
   },
   openGraph: {
-    url: '/cadastro/',
-    title: 'Cadastro | EmiteMax',
+    url: 'https://emitemax.com.br/cadastro/',
+    title: 'Criar Conta | EmiteMax — Teste Grátis por 7 Dias',
     description:
-      'Crie sua conta no EmiteMax e teste grátis por 7 dias. Emita NFe/NFCe com automações e sugestão de NCM por IA.',
+      'Crie sua conta no EmiteMax e teste grátis por 7 dias. Emita NFe e NFCe com IA que sugere NCM automaticamente.',
   },
 }
 

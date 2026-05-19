@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd'
 
 export const metadata: Metadata = {
   title: 'Recursos | Funcionalidades Completas para Emissão de NFe',
@@ -18,6 +19,10 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: 'https://emitemax.com.br/recursos/',
+    languages: {
+      'pt-BR': 'https://emitemax.com.br/recursos/',
+      'x-default': 'https://emitemax.com.br/recursos/',
+    },
   },
   openGraph: {
     url: 'https://emitemax.com.br/recursos/',
@@ -44,5 +49,10 @@ export default function RecursosLayout({
 }: {
   children: React.ReactNode
 }) {
-  return children
+  return (
+    <>
+      <BreadcrumbJsonLd items={[{ name: 'Recursos', url: 'https://emitemax.com.br/recursos/' }]} />
+      {children}
+    </>
+  )
 }

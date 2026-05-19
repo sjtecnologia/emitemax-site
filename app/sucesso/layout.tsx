@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: 'Sucesso',
   description: 'Página de confirmação (assinatura/compra).',
   alternates: {
-    canonical: '/sucesso/',
+    canonical: 'https://emitemax.com.br/sucesso/',
   },
   robots: {
     index: false,

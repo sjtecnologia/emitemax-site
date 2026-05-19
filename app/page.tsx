@@ -25,6 +25,10 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: 'https://emitemax.com.br/',
+    languages: {
+      'pt-BR': 'https://emitemax.com.br/',
+      'x-default': 'https://emitemax.com.br/',
+    },
   },
   openGraph: {
     url: 'https://emitemax.com.br/',

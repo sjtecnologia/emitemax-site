@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: 'Tickets',
   description: 'Abertura de ticket de suporte EmiteMax.',
   alternates: {
-    canonical: '/tickets/',
+    canonical: 'https://emitemax.com.br/tickets/',
   },
   robots: {
     index: false,
