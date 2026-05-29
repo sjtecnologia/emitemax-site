@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect } from 'react'
+import { useState } from 'react'
 import { Check } from 'lucide-react'
 import Link from 'next/link'
 import Header from '@/components/Header'
@@ -114,29 +114,6 @@ const planos: PlanoInfo[] = [
 export default function Precos() {
   const [isCheckoutOpen, setIsCheckoutOpen] = useState(false)
   const [selectedPlano, setSelectedPlano] = useState<PlanoInfo | null>(null)
-
-  // Atualizar meta tags dinamicamente para SEO
-  useEffect(() => {
-    document.title = 'Planos e Preços - EmiteMax | NFe com IA'
-    
-    // Atualizar meta description
-    let metaDescription = document.querySelector('meta[name="description"]')
-    if (!metaDescription) {
-      metaDescription = document.createElement('meta')
-      metaDescription.setAttribute('name', 'description')
-      document.head.appendChild(metaDescription)
-    }
-    metaDescription.setAttribute('content', 'Confira nossos planos de emissão de NFe com preços transparentes. A partir de R$ 60/mês com sugestão automática de NCM usando IA. Teste grátis por 7 dias!')
-    
-    // Adicionar canonical URL
-    let canonical = document.querySelector('link[rel="canonical"]')
-    if (!canonical) {
-      canonical = document.createElement('link')
-      canonical.setAttribute('rel', 'canonical')
-      document.head.appendChild(canonical)
-    }
-    canonical.setAttribute('href', 'https://emitemax.com.br/precos/')
-  }, [])
 
   const handleAssinaturaClick = (plano: PlanoInfo) => {
     setSelectedPlano(plano)

@@ -19,10 +19,6 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: 'https://emitemax.com.br/precos/',
-    languages: {
-      'pt-BR': 'https://emitemax.com.br/precos/',
-      'x-default': 'https://emitemax.com.br/precos/',
-    },
   },
   openGraph: {
     url: 'https://emitemax.com.br/precos/',
