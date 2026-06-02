@@ -161,7 +161,9 @@ c) PIX com QR Code enviado via email.
 
 **III.3.** Havendo qualquer tipo de problema com o meio de pagamento, fica a LICENCIADA obrigada a sanar e/ou substituir imediatamente o meio de pagamento, sob pena de suspensão imediata de acesso ao sistema EmiteMax até que seja regularizado o pagamento.
 
-**III.3.1.** Em caso de atraso superior a 10 (dez) dias corridos, a LICENCIANTE terá o direito de suspender o acesso e cancelar a conta da LICENCIADA, sem prejuízo da cobrança dos valores devidos.
+**III.3.1.** Fica a LICENCIADA (CONTRATANTE) responsável por manter sempre atualizado, em seus dados cadastrais, cartão de crédito válido para cobrança da assinatura. Em caso de recusa do pagamento por meio do cartão previamente informado, deverá regularizar ou substituir imediatamente o meio de pagamento, sob pena de suspensão imediata dos serviços.
+
+**III.3.2.** Em caso de atraso superior a 10 (dez) dias corridos, a LICENCIANTE terá o direito de suspender o acesso e cancelar a conta da LICENCIADA, sem prejuízo da cobrança dos valores devidos.
 
 **III.4.** A LICENCIADA poderá alterar seu plano de assinatura a qualquer momento:
 
