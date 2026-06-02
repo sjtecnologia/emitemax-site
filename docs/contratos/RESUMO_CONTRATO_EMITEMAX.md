@@ -50,6 +50,8 @@ O **EmiteMax** é um sistema web para emitir e gerenciar Notas Fiscais Eletrôni
 3. **PIX** (QR Code enviado por email)
 
 ### ⚠️ Atraso no pagamento:
+- Você deve manter sempre um cartão de crédito válido e atualizado nos dados cadastrais
+- Se o cartão informado recusar a cobrança, o meio de pagamento deve ser regularizado imediatamente
 - Após **5 dias**: Suspensão do acesso
 - Após **10 dias**: Multa de 10% + juros de 1% ao mês
 - Após **30 dias**: Cancelamento da conta + inscrição em SPC/SERASA
