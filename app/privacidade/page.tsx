@@ -266,7 +266,7 @@ export default function Privacidade() {
 
             <div className="border-t pt-6 mt-8">
               <p className="text-sm text-gray-500 text-center">
-                Última atualização: Dezembro de 2024
+                Última atualização: Julho de 2026
               </p>
             </div>
           </div>
