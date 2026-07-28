@@ -243,7 +243,7 @@ export default function SistemaTickets() {
               <div className="space-y-2 text-sm text-gray-600">
                 <p>📧 <strong>Email:</strong> suporte@emitemax.com.br</p>
                 <p>📱 <strong>WhatsApp:</strong> (17) 99752-6150</p>
-                <p>⏰ <strong>Horário:</strong> Segunda a Sexta, 9h às 18h</p>
+                <p>⏰ <strong>Horário:</strong> Segunda a Sexta, 8h às 17h</p>
               </div>
             </div>
           </div>
