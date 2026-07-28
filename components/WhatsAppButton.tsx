@@ -1,7 +1,7 @@
 'use client'
 
 export default function WhatsAppButton() {
-  const phoneNumber = '5517988105545' // Formato internacional
+  const phoneNumber = '5517997526150' // Formato internacional
   const message = 'Olá! Gostaria de saber mais sobre o EmiteMax.'
 
   const handleClick = () => {

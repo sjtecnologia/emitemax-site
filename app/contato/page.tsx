@@ -95,8 +95,8 @@ export default function Contato() {
                   <Phone className="w-6 h-6 mr-4 mt-1 flex-shrink-0" />
                   <div>
                     <h3 className="font-semibold mb-1">WhatsApp</h3>
-                    <a href="https://wa.me/5517988105545" className="hover:underline">
-                      (17) 98810-5545
+                    <a href="https://wa.me/5517997526150" className="hover:underline">
+                      (17) 99752-6150
                     </a>
                   </div>
                 </div>

@@ -146,7 +146,7 @@ Para usar o EmiteMax, você precisa:
 - 🌐 **Site:** www.emitemax.com.br
 - 📧 **Email:** suporte@emitemax.com.br
 - 💬 **Sistema de Tickets:** No painel do sistema
-- 📱 **WhatsApp:** (17) 98810-5545 (apenas suporte técnico)
+- 📱 **WhatsApp:** (17) 99752-6150 (apenas suporte técnico)
 
 ### Horários de atendimento:
 | Plano | Horário | Tempo de Resposta |

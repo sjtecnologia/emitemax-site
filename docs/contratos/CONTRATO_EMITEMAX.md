@@ -629,8 +629,8 @@ b) **Email de Suporte:** contato@emitemax.com.br
 c) **Email Comercial:** contato@emitemax.com.br
 d) **Sistema de Tickets:** Disponível no painel de controle do sistema
 e) **Base de Conhecimento:** Artigos e tutoriais disponíveis no site
-f) **Telefone:** 17-3211-8981 (horário comercial)
-g) **WhatsApp:** 17-98810-5545 (apenas para suporte técnico)
+f) **Telefone:** (17) 99752-6150 (horário comercial)
+g) **WhatsApp:** (17) 99752-6150 (apenas para suporte técnico)
 
 **XIII.4.2.** Horário de Atendimento:
 - **Suporte Técnico:** Segunda a Sexta, 9h às 18h (horário de Brasília)

@@ -213,7 +213,7 @@ export default function Termos() {
               </p>
               <ul className="list-none text-gray-700 space-y-2">
                 <li><strong>Email:</strong> contato@emitemax.com.br</li>
-                <li><strong>WhatsApp:</strong> (17) 98810-5545</li>
+                <li><strong>WhatsApp:</strong> (17) 99752-6150</li>
               </ul>
             </section>
 

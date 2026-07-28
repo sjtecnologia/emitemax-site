@@ -167,7 +167,7 @@ try {
         // Se mail() falhar, registrar no log e retornar erro amigável
         error_log('Erro ao enviar email: Função mail() retornou false');
         
-        throw new Exception('Não foi possível enviar o email. Por favor, tente novamente mais tarde ou entre em contato pelo WhatsApp: (17) 98810-5545');
+        throw new Exception('Não foi possível enviar o email. Por favor, tente novamente mais tarde ou entre em contato pelo WhatsApp: (17) 99752-6150');
     }
     
 } catch (Exception $e) {
