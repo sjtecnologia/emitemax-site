@@ -106,8 +106,7 @@ export default function Contato() {
                   <div>
                     <h3 className="font-semibold mb-1">Atendimento</h3>
                     <p className="text-blue-100">
-                      Segunda a Sexta: 8h às 18h<br />
-                      Sábados: 8h às 12h
+                      Segunda a Sexta: 8h às 17h
                     </p>
                   </div>
                 </div>
