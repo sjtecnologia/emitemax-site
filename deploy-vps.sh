@@ -1,11 +1,10 @@
-#!/usr/bin/expect -f
+#!/bin/bash
+# Deploy do emitemax-site na VPS.
+# Autenticacao via chave SSH (ou senha digitada interativamente). Nenhum segredo fica no repositorio.
+set -euo pipefail
 
-set timeout 300
-spawn ssh -o StrictHostKeyChecking=no root@31.97.14.19 "cd ~/apps/emitemax-site && git pull origin main && npm run build && pm2 restart emitemax"
-expect {
-    "password:" {
-        send "jw+C9qXhxgs+bJwf2)Tq\r"
-        exp_continue
-    }
-    eof
-}
+HOST="${DEPLOY_HOST:-emitemax-vps}"
+APP_DIR="${DEPLOY_APP_DIR:-~/apps/emitemax-site}"
+
+ssh -o StrictHostKeyChecking=accept-new "$HOST" \
+  "cd $APP_DIR && git pull origin main && npm run build && pm2 restart emitemax"
