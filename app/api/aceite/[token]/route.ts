@@ -51,7 +51,8 @@ export async function POST(
     const userAgent = request.headers.get('user-agent') || 'unknown'
 
     // Reaproveita a rota de cadastro usada pelo checkout, sem duplicar a regra de negocio.
-    const createResponse = await fetch(`${request.nextUrl.origin}/api/clientes/create`, {
+    const internalBase = process.env.INTERNAL_API_URL || request.nextUrl.origin
+    const createResponse = await fetch(`${internalBase}/api/clientes/create`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({

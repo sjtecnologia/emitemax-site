@@ -3,8 +3,16 @@ import { randomBytes } from 'crypto'
 import pool from '@/lib/db'
 import { isAuthorizedAdmin } from '@/lib/admin-auth'
 import { createTransporter, escapeHtml, mailFrom } from '@/lib/mailer'
+import { site } from '@/lib/site-content'
 
 const VALIDADE_DIAS = 7
+
+/** O host publico nao pode vir do request: atras do proxy ele resolve para o host interno. */
+function baseUrl(request: NextRequest) {
+  if (process.env.NEXT_PUBLIC_SITE_URL) return process.env.NEXT_PUBLIC_SITE_URL
+  if (process.env.NODE_ENV === 'production') return site.url
+  return request.nextUrl.origin
+}
 
 export async function POST(request: NextRequest) {
   if (!isAuthorizedAdmin(request)) {
@@ -71,7 +79,7 @@ export async function POST(request: NextRequest) {
       ]
     )
 
-    const origin = request.nextUrl.origin
+    const origin = baseUrl(request)
     const link = `${origin}/aceite/${token}`
 
     let emailSent = false
