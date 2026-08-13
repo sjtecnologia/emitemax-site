@@ -1,4 +1,4 @@
-import { ChevronDown } from 'lucide-react'
+import { Plus } from 'lucide-react'
 import { Section, SectionHeading } from '@/components/ui/Section'
 import { faqItems } from '@/lib/faq-content'
 
@@ -15,29 +15,25 @@ const faqSchema = {
 
 export default function Faq() {
   return (
-    <Section id="faq" aria-labelledby="faq-titulo" className="bg-ink-50">
+    <Section id="faq" aria-labelledby="faq-titulo" className="border-t border-ink-200 bg-white">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
 
-      <SectionHeading
-        id="faq-titulo"
-        eyebrow="Dúvidas frequentes"
-        title="Perguntas que recebemos com frequência"
-      />
+      <SectionHeading id="faq-titulo" title="Perguntas frequentes" />
 
-      <div className="mx-auto mt-12 max-w-3xl divide-y divide-ink-200 overflow-hidden rounded-panel border border-ink-200 bg-white">
+      <div className="mx-auto mt-14 max-w-3xl">
         {faqItems.map((item) => (
-          <details key={item.question} className="group">
-            <summary className="flex cursor-pointer items-center justify-between gap-4 px-6 py-5 font-medium text-ink-900 marker:content-none hover:bg-ink-50">
+          <details key={item.question} className="group border-b border-ink-200">
+            <summary className="flex cursor-pointer list-none items-start justify-between gap-6 py-5 text-left font-medium text-ink-900 marker:content-none hover:text-brand-700">
               {item.question}
-              <ChevronDown
-                className="h-5 w-5 shrink-0 text-ink-400 transition-transform duration-200 group-open:rotate-180"
+              <Plus
+                className="mt-0.5 h-5 w-5 shrink-0 text-ink-400 transition-transform duration-200 group-open:rotate-45"
                 aria-hidden="true"
               />
             </summary>
-            <p className="px-6 pb-5 leading-relaxed text-ink-600">{item.answer}</p>
+            <p className="pb-6 pr-11 leading-relaxed text-ink-600">{item.answer}</p>
           </details>
         ))}
       </div>

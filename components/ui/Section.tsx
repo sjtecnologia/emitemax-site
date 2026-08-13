@@ -16,8 +16,8 @@ export function Section({
   ...rest
 }: SectionProps) {
   return (
-    <section id={id} className={cn('py-16 md:py-24', className)} {...rest}>
-      <div className={cn('container mx-auto px-4 max-w-6xl', containerClassName)}>
+    <section id={id} className={cn('py-20 md:py-28', className)} {...rest}>
+      <div className={cn('container mx-auto px-6 max-w-6xl', containerClassName)}>
         {children}
       </div>
     </section>
@@ -30,6 +30,7 @@ type HeadingProps = {
   description?: string
   id?: string
   align?: 'left' | 'center'
+  tone?: 'light' | 'dark'
   className?: string
 }
 
@@ -39,29 +40,45 @@ export function SectionHeading({
   description,
   id,
   align = 'center',
+  tone = 'light',
   className,
 }: HeadingProps) {
   return (
     <div
       className={cn(
-        'max-w-3xl',
+        'max-w-2xl',
         align === 'center' ? 'mx-auto text-center' : 'text-left',
         className
       )}
     >
       {eyebrow && (
-        <p className="text-sm font-semibold uppercase tracking-wide text-brand-600 mb-3">
+        <p
+          className={cn(
+            'mb-4 text-sm font-medium',
+            tone === 'dark' ? 'text-brand-300' : 'text-brand-600'
+          )}
+        >
           {eyebrow}
         </p>
       )}
       <h2
         id={id}
-        className="text-3xl md:text-4xl font-bold text-ink-900 tracking-tight text-balance"
+        className={cn(
+          'text-3xl font-semibold tracking-tight md:text-[2.5rem] md:leading-[1.15] text-balance',
+          tone === 'dark' ? 'text-white' : 'text-ink-900'
+        )}
       >
         {title}
       </h2>
       {description && (
-        <p className="mt-4 text-lg text-ink-600 leading-relaxed">{description}</p>
+        <p
+          className={cn(
+            'mt-5 text-lg leading-relaxed',
+            tone === 'dark' ? 'text-ink-300' : 'text-ink-600'
+          )}
+        >
+          {description}
+        </p>
       )}
     </div>
   )

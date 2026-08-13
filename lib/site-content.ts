@@ -23,7 +23,7 @@ export const contact = {
 } as const
 
 export const cta = {
-  primary: { label: 'Ver planos', href: '/precos' },
+  primary: { label: 'Começar agora', href: '/precos' },
   secondary: { label: 'Conhecer o EmiteMax', href: '/recursos' },
   login: { label: 'Entrar', href: site.loginUrl },
 } as const
@@ -50,21 +50,22 @@ export type HeadlineVariant = keyof typeof headlines
 export const activeHeadline: HeadlineVariant = 'a'
 
 export const mainNav = [
+  { label: 'Produto', href: '/#produto' },
   { label: 'Recursos', href: '/recursos' },
-  { label: 'Preços', href: '/precos' },
-  { label: 'Sobre', href: '/sobre' },
-  { label: 'Suporte', href: '/tickets' },
-  { label: 'Contato', href: '/contato' },
+  { label: 'Planos', href: '/precos' },
+  { label: 'Para quem é', href: '/#para-quem' },
+  { label: 'FAQ', href: '/#faq' },
 ] as const
 
 export const footerNav = {
   produto: {
     title: 'Produto',
     links: [
+      { label: 'Emissão fiscal', href: '/#fiscal' },
+      { label: 'Gestão', href: '/#gestao' },
+      { label: 'Inteligência artificial', href: '/#ia' },
       { label: 'Recursos', href: '/recursos' },
-      { label: 'Preços', href: '/precos' },
-      { label: 'Criar conta', href: '/cadastro' },
-      { label: 'Entrar', href: site.loginUrl, external: true },
+      { label: 'Planos', href: '/precos' },
     ],
   },
   empresa: {
@@ -78,8 +79,8 @@ export const footerNav = {
     title: 'Suporte',
     links: [
       { label: 'Abrir chamado', href: '/tickets' },
+      { label: 'Perguntas frequentes', href: '/#faq' },
       { label: 'Falar no WhatsApp', href: contact.whatsappUrl, external: true },
-      { label: 'E-mail', href: `mailto:${contact.email}`, external: true },
     ],
   },
   legal: {

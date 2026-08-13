@@ -1,16 +1,17 @@
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import Hero from '@/components/home/Hero'
-import OverviewGrid from '@/components/home/OverviewGrid'
+import TrustBar from '@/components/home/TrustBar'
+import ProductTour from '@/components/home/ProductTour'
 import FiscalSection from '@/components/home/FiscalSection'
-import AiFiscalShowcase from '@/components/home/AiFiscalShowcase'
-import FiscalAssistant from '@/components/home/FiscalAssistant'
-import StockSection from '@/components/home/StockSection'
-import CashFlowSection from '@/components/home/CashFlowSection'
-import ClientsReportsSection from '@/components/home/ClientsReportsSection'
-import MarketplaceShowcase from '@/components/home/MarketplaceShowcase'
-import PlatformSection from '@/components/home/PlatformSection'
-import HowItWorks from '@/components/home/HowItWorks'
+import ManagementSection from '@/components/home/ManagementSection'
+import AiSection from '@/components/home/AiSection'
+import CommercialAi from '@/components/home/CommercialAi'
+import BrazilSection from '@/components/home/BrazilSection'
+import Differentials from '@/components/home/Differentials'
+import ProductDemo from '@/components/home/ProductDemo'
+import PricingPreview from '@/components/home/PricingPreview'
+import Testimonials from '@/components/home/Testimonials'
 import Audience from '@/components/home/Audience'
 import Faq from '@/components/home/Faq'
 import FinalCta from '@/components/home/FinalCta'
@@ -69,16 +70,17 @@ export default function Home() {
 
       <main id="conteudo" role="main">
       <Hero />
-      <OverviewGrid />
+      <TrustBar />
+      <ProductTour />
       <FiscalSection />
-      <AiFiscalShowcase />
-      <FiscalAssistant />
-      <StockSection />
-      <CashFlowSection />
-      <ClientsReportsSection />
-      <MarketplaceShowcase />
-      <PlatformSection />
-      <HowItWorks />
+      <ManagementSection />
+      <AiSection />
+      <CommercialAi />
+      <BrazilSection />
+      <Differentials />
+      <ProductDemo />
+      <PricingPreview />
+      <Testimonials />
       <Audience />
       <Faq />
       <FinalCta />
