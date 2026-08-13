@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
+import { trackEvent } from '@/lib/analytics'
 import { Mail, Phone, MapPin } from 'lucide-react'
 
 export default function Contato() {
@@ -36,6 +37,7 @@ export default function Contato() {
 
       if (response.ok && data.success) {
         setSucesso(true)
+        trackEvent('contact_submit', { form: 'contato' })
         setFormData({
           nome: '',
           email: '',

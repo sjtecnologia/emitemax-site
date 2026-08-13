@@ -4,6 +4,7 @@ import { useState } from 'react'
 import { Send, MessageSquare, User, Mail, FileText } from 'lucide-react'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
+import { trackEvent } from '@/lib/analytics'
 
 export default function SistemaTickets() {
   const [formData, setFormData] = useState({
@@ -49,6 +50,7 @@ export default function SistemaTickets() {
       }
 
       setSuccess(true)
+      trackEvent('ticket_submit', { category: formData.category, priority: formData.priority })
       setFormData({
         name: '',
         email: '',

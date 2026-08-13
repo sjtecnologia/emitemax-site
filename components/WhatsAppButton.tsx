@@ -1,12 +1,12 @@
 'use client'
 
-export default function WhatsAppButton() {
-  const phoneNumber = '5517997526150' // Formato internacional
-  const message = 'Olá! Gostaria de saber mais sobre o EmiteMax.'
+import { contact } from '@/lib/site-content'
+import { trackEvent } from '@/lib/analytics'
 
+export default function WhatsAppButton() {
   const handleClick = () => {
-    const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`
-    window.open(url, '_blank')
+    trackEvent('whatsapp_click', { location: 'floating_button' })
+    window.open(contact.whatsappUrl, '_blank', 'noopener,noreferrer')
   }
 
   return (

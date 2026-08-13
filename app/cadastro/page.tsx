@@ -7,6 +7,7 @@ import * as z from 'zod'
 import { Loader2 } from 'lucide-react'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
+import { trackEvent } from '@/lib/analytics'
 import Link from 'next/link'
 
 const cadastroSchema = z.object({
@@ -44,6 +45,7 @@ export default function Cadastro() {
   const onSubmit = async (data: CadastroForm) => {
     setLoading(true)
     setError('')
+    trackEvent('sign_up_start', { form: 'cadastro' })
 
     try {
       // TODO: Integrar com a API real
@@ -53,6 +55,7 @@ export default function Cadastro() {
       await new Promise(resolve => setTimeout(resolve, 2000))
       
       setSuccess(true)
+      trackEvent('sign_up_complete', { form: 'cadastro' })
     } catch (err) {
       setError('Erro ao criar conta. Tente novamente.')
       console.error(err)

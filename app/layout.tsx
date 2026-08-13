@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     default: 'EmiteMax - Emissão de NFe com Inteligência Artificial',
     template: '%s | EmiteMax'
   },
-  description: 'Sistema completo para emissão de Notas Fiscais Eletrônicas (NFe, NFSe, NFCe) com sugestão automática de NCM usando Inteligência Artificial. Economize tempo, evite erros e simplifique sua gestão fiscal. Teste grátis por 7 dias!',
+  description: 'Sistema completo para emissão de Notas Fiscais Eletrônicas (NFe e NFCe) com sugestão automática de NCM usando Inteligência Artificial. Economize tempo, evite erros e simplifique sua gestão fiscal. Teste grátis por 7 dias!',
   keywords: ['NFe', 'Nota Fiscal Eletrônica', 'emissão NFe', 'NCM', 'inteligência artificial', 'IA', 'gestão fiscal', 'EmiteMax', 'nota fiscal'],
   authors: [{ name: 'EmiteMax' }],
   creator: 'EmiteMax',

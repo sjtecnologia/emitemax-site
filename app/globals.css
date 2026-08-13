@@ -2,10 +2,69 @@
 
 @theme {
   --font-family: Inter, sans-serif;
+
+  /* Marca — azul institucional, usado em links, CTA primario e destaques */
+  --color-brand-50: #eff6ff;
+  --color-brand-100: #dbeafe;
+  --color-brand-200: #bfdbfe;
+  --color-brand-300: #93c5fd;
+  --color-brand-400: #60a5fa;
+  --color-brand-500: #3b82f6;
+  --color-brand-600: #2563eb;
+  --color-brand-700: #1d4ed8;
+  --color-brand-800: #1e40af;
+  --color-brand-900: #1e3a8a;
+
+  /* Acento — reservado para superficies de IA e inteligencia */
+  --color-accent-50: #f5f3ff;
+  --color-accent-100: #ede9fe;
+  --color-accent-200: #ddd6fe;
+  --color-accent-400: #a78bfa;
+  --color-accent-500: #8b5cf6;
+  --color-accent-600: #7c3aed;
+  --color-accent-700: #6d28d9;
+
+  /* Texto e superficies neutras */
+  --color-ink-50: #f8fafc;
+  --color-ink-100: #f1f5f9;
+  --color-ink-200: #e2e8f0;
+  --color-ink-300: #cbd5e1;
+  --color-ink-400: #94a3b8;
+  --color-ink-500: #64748b;
+  --color-ink-600: #475569;
+  --color-ink-700: #334155;
+  --color-ink-800: #1e293b;
+  --color-ink-900: #0f172a;
+
+  /* Estados */
+  --color-success-500: #10b981;
+  --color-success-600: #059669;
+  --color-warning-500: #f59e0b;
+  --color-danger-500: #ef4444;
+  --color-danger-600: #dc2626;
+
+  /* Raios */
+  --radius-card: 0.75rem;
+  --radius-panel: 1rem;
+
+  /* Sombras — discretas, sem efeito neon */
+  --shadow-card: 0 1px 3px rgb(15 23 42 / 0.06), 0 1px 2px rgb(15 23 42 / 0.04);
+  --shadow-card-hover: 0 8px 24px rgb(15 23 42 / 0.08), 0 2px 6px rgb(15 23 42 / 0.04);
+  --shadow-panel: 0 12px 32px rgb(15 23 42 / 0.10);
+
+  /* Transicoes */
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 body {
   font-family: var(--font-family);
+}
+
+/* Foco visivel consistente para navegacao por teclado */
+:focus-visible {
+  outline: 2px solid var(--color-brand-600);
+  outline-offset: 2px;
+  border-radius: 4px;
 }
 
 @keyframes blob {
@@ -105,6 +164,29 @@ body {
   animation: slide-in 0.4s ease-out;
 }
 
+/* Reveal ao rolar, sem JS. Navegadores sem scroll-timeline apenas exibem o fade inicial. */
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal {
+  animation: reveal-up 0.6s var(--ease-out-soft) both;
+}
+
+@supports (animation-timeline: view()) {
+  .reveal {
+    animation-timeline: view();
+    animation-range: entry 0% cover 25%;
+  }
+}
+
 /* Prose customization for contract display */
 .prose h1 {
   @apply text-2xl font-bold text-blue-900 mb-4 mt-6;
@@ -150,3 +232,23 @@ body {
 .prose th {
   @apply bg-blue-50 font-bold text-gray-900;
 }
+
+/* Respeita usuarios que pedem menos movimento no sistema operacional */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .animate-blob,
+  .animate-float,
+  .animate-gradient,
+  .animate-shimmer-slow {
+    animation: none !important;
+  }
+}
+

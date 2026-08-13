@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Screenshots originais do sistema (fonte para scripts/prepare-screenshots.py)
+/*.png

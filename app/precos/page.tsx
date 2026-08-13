@@ -1,11 +1,12 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Check } from 'lucide-react'
 import Link from 'next/link'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import PaymentModal from '@/components/PaymentModal'
+import { trackEvent } from '@/lib/analytics'
 import type { PlanoInfo } from '@/types/payment'
 
 const planos: PlanoInfo[] = [
@@ -115,7 +116,13 @@ export default function Precos() {
   const [isCheckoutOpen, setIsCheckoutOpen] = useState(false)
   const [selectedPlano, setSelectedPlano] = useState<PlanoInfo | null>(null)
 
+  useEffect(() => {
+    trackEvent('view_pricing', { plans_count: planos.length })
+  }, [])
+
   const handleAssinaturaClick = (plano: PlanoInfo) => {
+    trackEvent('select_plan', { plan_name: plano.nome, price: plano.preco })
+    trackEvent('begin_checkout', { plan_name: plano.nome, price: plano.preco, currency: 'BRL' })
     setSelectedPlano(plano)
     setIsCheckoutOpen(true)
   }
@@ -128,7 +135,7 @@ export default function Precos() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "EmiteMax - Sistema de Emissão de NFe",
-    "description": "Sistema completo para emissão de Notas Fiscais Eletrônicas (NFe, NFSe, NFCe) com sugestão automática de NCM usando Inteligência Artificial",
+    "description": "Sistema completo para emissão de Notas Fiscais Eletrônicas (NFe e NFCe) com sugestão automática de NCM usando Inteligência Artificial",
     "image": [
       "https://emitemax.com.br/emitemax-logo.png",
       "https://emitemax.com.br/opengraph-image"
@@ -137,43 +144,6 @@ export default function Precos() {
       "@type": "Brand",
       "name": "EmiteMax"
     },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.8",
-      "reviewCount": "127",
-      "bestRating": "5",
-      "worstRating": "1"
-    },
-    "review": [
-      {
-        "@type": "Review",
-        "author": {
-          "@type": "Person",
-          "name": "Maria Silva"
-        },
-        "datePublished": "2025-12-15",
-        "reviewBody": "Sistema excelente! A sugestão automática de NCM economiza muito tempo. Suporte rápido e eficiente.",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-          "bestRating": "5"
-        }
-      },
-      {
-        "@type": "Review",
-        "author": {
-          "@type": "Person",
-          "name": "João Santos"
-        },
-        "datePublished": "2026-01-20",
-        "reviewBody": "Interface intuitiva e fácil de usar. A IA para classificação fiscal é muito precisa.",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-          "bestRating": "5"
-        }
-      }
-    ],
     "offers": planos.map(plano => ({
       "@type": "Offer",
       "name": plano.nome,

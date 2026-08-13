@@ -1,7 +1,8 @@
 import type { MetadataRoute } from 'next'
 
 const SITE_URL = 'https://emitemax.com.br'
-const LAST_MODIFIED = new Date('2025-05-19')
+// Atualiza a cada build, evitando data congelada no passado.
+const LAST_MODIFIED = new Date()
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
