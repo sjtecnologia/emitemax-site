@@ -1,6 +1,8 @@
 User-agent: *
 Allow: /
 Disallow: /api/
+Disallow: /admin/
+Disallow: /aceite/
 
 # ——————————————————————————————
 # Crawlers de IA — permitidos (conteúdo público)

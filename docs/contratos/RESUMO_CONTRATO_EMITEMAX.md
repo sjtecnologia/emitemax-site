@@ -8,18 +8,41 @@
 
 ## 🎯 O QUE VOCÊ ESTÁ CONTRATANDO
 
-O **EmiteMax** é um sistema web para emitir e gerenciar Notas Fiscais Eletrônicas (NFe) e Notas Fiscais de Consumidor Eletrônicas (NFCe), integrado com a SEFAZ.
+O **EmiteMax** é um sistema web para emitir documentos fiscais e organizar a operação da sua empresa, integrado com a SEFAZ.
 
-**Principais recursos:**
-- ✅ Emissão de NFe e NFCe
-- ✅ Cálculo automático de impostos (ICMS, IPI, PIS, COFINS, ISS, IBS/CBS)
-- ✅ Integração com SEFAZ
-- ✅ Cadastro de produtos, serviços, clientes e fornecedores
-- ✅ Envio de notas por email
-- ✅ Relatórios fiscais e gerenciais
-- ✅ IA para sugestão de NCM
+**Emissão fiscal:**
+- ✅ Emissão de NF-e (modelo 55) e NFC-e (modelo 65)
+- ✅ Integração com a SEFAZ
+- ✅ Cálculo de impostos (ICMS, IPI, PIS, COFINS, ISS, IBS/CBS)
 - ✅ Cancelamento e inutilização de notas
-- ✅ Suporte técnico online
+- ✅ Envio de notas por email
+
+**Gestão:**
+- ✅ Cadastro de produtos, serviços, clientes e fornecedores
+- ✅ Controle de estoque (entradas, saídas, saldo e movimentações)
+- ✅ Fluxo de caixa (entradas, saídas e saldo)
+- ✅ Relatórios fiscais e gerenciais
+- ✅ Multiempresa e multiusuário (conforme o plano)
+- ✅ API de integração
+
+**Inteligência artificial (apoio, sempre revise antes de usar):**
+- ✅ Sugestão de NCM
+- ✅ Sugestão de CFOP
+- ✅ Assistente fiscal
+- ✅ Geração de anúncios e mensagens comerciais
+
+**Em homologação (ainda não disponível):**
+- ⏳ NFS-e
+
+---
+
+## 🆓 PERÍODO DE TESTE
+
+- Você tem **7 dias para testar** o plano escolhido
+- É necessário cadastrar um meio de pagamento, mas **nada é cobrado durante os 7 dias**
+- Se não cancelar até o fim do período, a assinatura vira plano pago automaticamente
+- Você pode cancelar a qualquer momento durante o teste, sem custo
+- Notas emitidas no período de teste têm validade legal normal
 
 ---
 
@@ -31,7 +54,7 @@ O **EmiteMax** é um sistema web para emitir e gerenciar Notas Fiscais Eletrôni
 | **Intermediário** | R$ 70,00 | 100 | 2 | 2 CNPJs | - |
 | **Profissional** | R$ 80,00 | 250 | 3 | 3 CNPJs | Relatórios avançados |
 | **Empresarial** | R$ 140,00 | 500 | 5 | 5 CNPJs | Relatórios + API + Suporte prioritário |
-| **Ilimitado** | R$ 300,00 | ∞ Ilimitado | 10+ | ∞ Ilimitado | Tudo + Suporte 24/7 + Gerente de conta |
+| **Ilimitado** | R$ 300,00 | ∞ Ilimitado | 10+ | ∞ Ilimitado | Tudo + Gerente de conta |
 | **Avulso** | R$ 0,00 | - | 1 | 1 CNPJ | R$ 2,00 por nota emitida |
 
 ### 📌 Nota Importante:
@@ -44,10 +67,12 @@ O **EmiteMax** é um sistema web para emitir e gerenciar Notas Fiscais Eletrôni
 
 ## 💳 FORMAS DE PAGAMENTO
 
-### Opções disponíveis:
-1. **Cartão de Crédito** (débito automático no dia 1º de cada mês)
-2. **Boleto Bancário** (enviado até o 5º dia útil, vencimento dia 10)
-3. **PIX** (QR Code enviado por email)
+### Planos de Assinatura (Recorrentes):
+**Somente Cartão de Crédito** (cobrança recorrente automática)
+- ✅ Cadastro único no Mercado Pago
+- ✅ Cobrança automática no início de cada período
+- ✅ Ambiente 100% seguro (PCI DSS Compliant)
+- ✅ Cancele quando quiser sem multa
 
 ### ⚠️ Atraso no pagamento:
 - Você deve manter sempre um cartão de crédito válido e atualizado nos dados cadastrais
@@ -144,7 +169,7 @@ Para usar o EmiteMax, você precisa:
 - 🌐 **Site:** www.emitemax.com.br
 - 📧 **Email:** suporte@emitemax.com.br
 - 💬 **Sistema de Tickets:** No painel do sistema
-- 📱 **WhatsApp:** [Número] (apenas suporte técnico)
+- 📱 **WhatsApp:** (17) 99752-6150 (apenas suporte técnico)
 
 ### Horários de atendimento:
 | Plano | Horário | Tempo de Resposta |
@@ -281,8 +306,7 @@ Fazem parte do contrato completo:
 ### Dúvidas?
 
 📧 **Antes de assinar, tire suas dúvidas:** contato@emitemax.com.br  
-📞 **Telefone:** [Adicionar telefone]  
-💬 **Chat:** www.emitemax.com.br
+ **Chat:** www.emitemax.com.br
 
 ---
 

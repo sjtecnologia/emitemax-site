@@ -14,7 +14,7 @@
 
 **I.2.** O referido sistema consiste em plataforma web denominada **"EmiteMax"** que estará disponível para acesso via navegadores web (Chrome, Firefox, Safari, Edge - versões atualizadas) em computadores desktop, notebooks, tablets e smartphones com conexão à internet.
 
-**I.3.** O EmiteMax é um sistema completo de emissão e gerenciamento de Notas Fiscais Eletrônicas (NFe) e Notas Fiscais de Consumidor Eletrônicas (NFCe), integrado com a Secretaria da Fazenda (SEFAZ) e demais órgãos competentes.
+**I.3.** O EmiteMax é uma plataforma de emissão de documentos fiscais eletrônicos e de gestão da operação empresarial, integrada com a Secretaria da Fazenda (SEFAZ) e demais órgãos competentes, contemplando os módulos fiscal, de gestão (estoque, fluxo de caixa, clientes e relatórios), de inteligência artificial e de integração via API, conforme detalhado na Cláusula II e observados os limites do plano contratado.
 
 ---
 
@@ -22,13 +22,35 @@
 
 **II.1.** Por meio da prestação dos serviços e do licenciamento do Software, a LICENCIANTE garantirá à LICENCIADA os serviços necessários e acesso ao sistema por meio do qual poderá:
 
+**Módulo fiscal:**
+
 a) Emitir Notas Fiscais Eletrônicas (NFe) e Notas Fiscais de Consumidor Eletrônicas (NFCe);
-b) Cadastrar e gerenciar produtos, serviços, clientes e fornecedores;
-c) Enviar NFe/NFCe para SEFAZ com certificação digital;
-d) Cancelar e inutilizar notas fiscais conforme legislação vigente;
-e) Enviar notas fiscais por email aos clientes;
-f) Consultar status de notas fiscais emitidas;
-g) Sugerir NCM (Nomenclatura Comum do Mercosul) via Inteligência Artificial.
+b) Enviar NFe/NFCe para SEFAZ com certificação digital;
+c) Cancelar e inutilizar notas fiscais conforme legislação vigente;
+d) Enviar notas fiscais por email aos clientes;
+e) Consultar status de notas fiscais emitidas;
+f) Calcular IBS e CBS conforme a Lei Complementar 214/2025, para o regime CRT 3.
+
+**Módulo de gestão:**
+
+g) Cadastrar e gerenciar produtos, serviços, clientes e fornecedores;
+h) Controlar estoque, com registro de entradas, saídas, saldo e movimentações;
+i) Registrar e acompanhar o fluxo de caixa, com entradas, saídas e saldo do período;
+j) Consultar relatórios das operações registradas no sistema.
+
+**Módulo de inteligência artificial:**
+
+k) Sugerir NCM (Nomenclatura Comum do Mercosul) via Inteligência Artificial;
+l) Sugerir CFOP (Código Fiscal de Operações e Prestações) via Inteligência Artificial;
+m) Disponibilizar assistente fiscal com Inteligência Artificial, de caráter informativo;
+n) Gerar textos de anúncios e mensagens comerciais via Inteligência Artificial.
+
+**Estrutura e integração:**
+
+o) Utilizar o sistema em regime multiempresa e multiusuário, observados os limites do plano contratado;
+p) Integrar o sistema a aplicações de terceiros por meio de API disponibilizada pela LICENCIANTE.
+
+**II.1.1.** Os recursos descritos no item II.1 estão sujeitos aos limites quantitativos do plano contratado, conforme a Cláusula III.
 
 **II.1.2.** Por meio da prestação dos serviços, a LICENCIANTE realizará:
 
@@ -96,6 +118,60 @@ h) Paralisações, greves ou outras interrupções nos serviços governamentais.
 **II.5.1.** Em caso de manutenção programada que possa impactar o uso do sistema, a LICENCIADA será avisada com antecedência mínima de 24 (vinte e quatro) horas, salvo em casos de emergência ou segurança.
 
 **II.5.2.** A LICENCIANTE se compromete a manter o sistema disponível em pelo menos 99,5% (noventa e nove vírgula cinco por cento) do tempo mensalmente, excluindo-se os períodos de manutenção programada.
+
+**II.6.** DOS RECURSOS DE INTELIGÊNCIA ARTIFICIAL
+
+**II.6.1.** O Software disponibiliza recursos baseados em Inteligência Artificial, aplicados tanto à rotina fiscal (sugestão de NCM, sugestão de CFOP e assistente fiscal) quanto à atividade comercial (geração de textos de anúncios e mensagens).
+
+**II.6.2.** Todas as sugestões, respostas e conteúdos produzidos por esses recursos possuem **caráter auxiliar e meramente informativo**, sendo geradas por algoritmos de aprendizado de máquina a partir das informações fornecidas pela LICENCIADA.
+
+**II.6.3.** Os recursos de Inteligência Artificial **NÃO constituem** consultoria fiscal, contábil, tributária ou jurídica, e **NÃO substituem** a análise de profissional habilitado.
+
+**II.6.4.** A LICENCIADA é **exclusivamente responsável** pela conferência, validação e decisão final quanto a qualquer informação sugerida pelo sistema, especialmente classificações fiscais, antes de sua utilização na emissão de documentos fiscais.
+
+**II.6.5.** Quanto aos conteúdos comerciais gerados por Inteligência Artificial, a LICENCIADA é responsável por revisá-los antes da publicação ou do envio, respondendo integralmente pela veracidade das informações divulgadas, pela conformidade com as regras da plataforma de destino e pelo cumprimento do Código de Defesa do Consumidor (Lei nº 8.078/1990).
+
+**II.6.6.** A LICENCIANTE não garante exatidão, completude ou adequação das sugestões geradas a casos concretos, tampouco responde por prejuízos decorrentes de sua utilização sem a devida validação pela LICENCIADA.
+
+**II.7.** DA NOTA FISCAL DE SERVIÇO ELETRÔNICA (NFS-e)
+
+**II.7.1.** A funcionalidade de emissão de NFS-e encontra-se em fase de homologação e **não integra o escopo dos serviços contratados** até que a LICENCIANTE comunique formalmente sua disponibilização.
+
+**II.7.2.** A eventual disponibilização futura da NFS-e não implicará, por si só, alteração dos valores contratados, salvo comunicação prévia nos termos da Cláusula IX.
+
+**II.8.** DA API DE INTEGRAÇÃO
+
+**II.8.1.** A LICENCIANTE disponibiliza API para integração do Software com sistemas de terceiros, cujo uso está sujeito às condições técnicas e à documentação vigentes.
+
+**II.8.2.** A LICENCIADA é responsável pela guarda e pelo sigilo das credenciais de acesso à API, respondendo por todas as operações realizadas por meio delas.
+
+**II.8.3.** A LICENCIANTE poderá estabelecer limites técnicos de uso, tais como limites de requisições por período, visando preservar a estabilidade e a segurança do serviço para todos os usuários.
+
+**II.8.4.** Alterações que impactem integrações existentes serão comunicadas previamente, observado o disposto na Cláusula IX, ressalvadas as alterações necessárias por exigência legal ou de segurança.
+
+**II.8.5.** A LICENCIANTE não responde por falhas, indisponibilidades ou prejuízos decorrentes de sistemas de terceiros integrados por iniciativa da LICENCIADA.
+
+**II.9.** DO REGIME MULTIEMPRESA E MULTIUSUÁRIO
+
+**II.9.1.** O Software permite a gestão de mais de uma empresa (CNPJ) e o acesso simultâneo de mais de um usuário, observados os limites quantitativos do plano contratado, conforme a Cláusula III.
+
+**II.9.2.** A LICENCIADA é responsável pela criação, manutenção e exclusão dos usuários vinculados à sua conta, bem como pela definição de quem terá acesso ao sistema.
+
+**II.9.3.** A LICENCIADA responde integralmente por todos os atos praticados pelos usuários que cadastrar, inclusive pela emissão de documentos fiscais realizada por eles.
+
+**II.9.4.** A LICENCIADA declara possuir poderes e autorização para incluir no sistema as empresas que cadastrar, respondendo perante terceiros por eventual ausência de tal autorização.
+
+**II.10.** DO PERÍODO DE TESTE
+
+**II.10.1.** A LICENCIADA disporá de período de teste de 7 (sete) dias corridos, contados da confirmação do cadastro, durante o qual poderá utilizar os recursos do plano escolhido.
+
+**II.10.2.** A contratação do período de teste exige o cadastro de meio de pagamento válido, sendo certo que **nenhuma cobrança será realizada durante os 7 (sete) dias**.
+
+**II.10.3.** Encerrado o período de teste sem manifestação da LICENCIADA, a assinatura será automaticamente convertida em plano pago, iniciando-se a cobrança do valor correspondente ao plano escolhido, conforme a Cláusula IV.
+
+**II.10.4.** A LICENCIADA poderá cancelar a assinatura a qualquer momento durante o período de teste, sem qualquer ônus, nos termos da Cláusula VIII.
+
+**II.10.5.** Os documentos fiscais eventualmente emitidos durante o período de teste possuem plena validade legal e são de inteira responsabilidade da LICENCIADA.
 
 ---
 
@@ -347,8 +423,8 @@ e) Legislação aplicável de proteção de dados.
 **X.2.** Papéis e Responsabilidades LGPD:
 
 a) **LICENCIANTE**: Atua como **Controladora** dos dados de cadastro e acesso da LICENCIADA;
-b) **LICENCIANTE**: Atua como **Operadora** dos dados fiscais inseridos pela LICENCIADA no sistema;
-c) **LICENCIADA**: Atua como **Controladora** dos dados de seus clientes, fornecedores e empregados cadastrados no sistema.
+b) **LICENCIANTE**: Atua como **Operadora** dos dados fiscais, de gestão e demais informações inseridas pela LICENCIADA no sistema;
+c) **LICENCIADA**: Atua como **Controladora** dos dados de seus clientes, fornecedores, empregados e usuários cadastrados no sistema.
 
 **X.3.** Fica vedada a utilização dos Dados Pessoais para quaisquer finalidades que não tenham sido expressamente autorizadas pelas Partes nos termos deste instrumento.
 
@@ -385,6 +461,15 @@ f) Cumprir todas as obrigações legais como Controladora de dados.
 - Cadastro de fornecedores (nome/razão social, CPF/CNPJ, endereço, contatos)
 - Dados de produtos e serviços (descrição, preços, impostos, NCM, CFOP)
 - Informações fiscais das notas emitidas (valores, tributos, natureza da operação)
+- Movimentações de estoque (entradas, saídas, saldos e histórico)
+- Lançamentos de fluxo de caixa (entradas, saídas e saldos)
+- Dados dos usuários cadastrados pela LICENCIADA para acesso ao sistema
+
+**X.6.1.** Tratamento por Inteligência Artificial:
+
+a) As informações submetidas aos recursos de Inteligência Artificial são processadas exclusivamente para gerar a sugestão ou o conteúdo solicitado pela LICENCIADA;
+b) A LICENCIADA não deve inserir dados pessoais desnecessários nos campos submetidos a esses recursos;
+c) O aprimoramento dos modelos, quando realizado, utiliza dados anonimizados, sem identificação da LICENCIADA ou de seus clientes.
 
 **X.7.** Retenção de Dados:
 

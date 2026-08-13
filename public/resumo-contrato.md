@@ -8,18 +8,41 @@
 
 ## 🎯 O QUE VOCÊ ESTÁ CONTRATANDO
 
-O **EmiteMax** é um sistema web para emitir e gerenciar Notas Fiscais Eletrônicas (NFe) e Notas Fiscais de Consumidor Eletrônicas (NFCe), integrado com a SEFAZ.
+O **EmiteMax** é um sistema web para emitir documentos fiscais e organizar a operação da sua empresa, integrado com a SEFAZ.
 
-**Principais recursos:**
-- ✅ Emissão de NFe e NFCe
-- ✅ Cálculo automático de impostos (ICMS, IPI, PIS, COFINS, ISS, IBS/CBS)
-- ✅ Integração com SEFAZ
-- ✅ Cadastro de produtos, serviços, clientes e fornecedores
-- ✅ Envio de notas por email
-- ✅ Relatórios fiscais e gerenciais
-- ✅ IA para sugestão de NCM
+**Emissão fiscal:**
+- ✅ Emissão de NF-e (modelo 55) e NFC-e (modelo 65)
+- ✅ Integração com a SEFAZ
+- ✅ Cálculo de impostos (ICMS, IPI, PIS, COFINS, ISS, IBS/CBS)
 - ✅ Cancelamento e inutilização de notas
-- ✅ Suporte técnico online
+- ✅ Envio de notas por email
+
+**Gestão:**
+- ✅ Cadastro de produtos, serviços, clientes e fornecedores
+- ✅ Controle de estoque (entradas, saídas, saldo e movimentações)
+- ✅ Fluxo de caixa (entradas, saídas e saldo)
+- ✅ Relatórios fiscais e gerenciais
+- ✅ Multiempresa e multiusuário (conforme o plano)
+- ✅ API de integração
+
+**Inteligência artificial (apoio, sempre revise antes de usar):**
+- ✅ Sugestão de NCM
+- ✅ Sugestão de CFOP
+- ✅ Assistente fiscal
+- ✅ Geração de anúncios e mensagens comerciais
+
+**Em homologação (ainda não disponível):**
+- ⏳ NFS-e
+
+---
+
+## 🆓 PERÍODO DE TESTE
+
+- Você tem **7 dias para testar** o plano escolhido
+- É necessário cadastrar um meio de pagamento, mas **nada é cobrado durante os 7 dias**
+- Se não cancelar até o fim do período, a assinatura vira plano pago automaticamente
+- Você pode cancelar a qualquer momento durante o teste, sem custo
+- Notas emitidas no período de teste têm validade legal normal
 
 ---
 
@@ -31,7 +54,7 @@ O **EmiteMax** é um sistema web para emitir e gerenciar Notas Fiscais Eletrôni
 | **Intermediário** | R$ 70,00 | 100 | 2 | 2 CNPJs | - |
 | **Profissional** | R$ 80,00 | 250 | 3 | 3 CNPJs | Relatórios avançados |
 | **Empresarial** | R$ 140,00 | 500 | 5 | 5 CNPJs | Relatórios + API + Suporte prioritário |
-| **Ilimitado** | R$ 300,00 | ∞ Ilimitado | 10+ | ∞ Ilimitado | Tudo + Suporte 24/7 + Gerente de conta |
+| **Ilimitado** | R$ 300,00 | ∞ Ilimitado | 10+ | ∞ Ilimitado | Tudo + Gerente de conta |
 | **Avulso** | R$ 0,00 | - | 1 | 1 CNPJ | R$ 2,00 por nota emitida |
 
 ### 📌 Nota Importante:
