@@ -6,6 +6,8 @@ export type ConversionEvent =
   | 'checkout_step'
   | 'sign_up_start'
   | 'sign_up_complete'
+  | 'generate_lead'
+  | 'trial_start'
   | 'login_click'
   | 'contact_submit'
   | 'ticket_submit'
@@ -21,6 +23,15 @@ declare global {
   }
 }
 
+const canonicalAliases: Partial<Record<ConversionEvent, ConversionEvent>> = {
+  contact_submit: 'generate_lead',
+  sign_up_complete: 'trial_start',
+}
+
+function sendEvent(event: ConversionEvent, params: EventParams) {
+  window.gtag?.('event', event, params)
+}
+
 /** Envia um evento para o GA4. Silencioso quando o gtag ainda nao carregou. */
 export function trackEvent(event: ConversionEvent, params: EventParams = {}) {
   if (typeof window === 'undefined' || typeof window.gtag !== 'function') return
@@ -29,7 +40,12 @@ export function trackEvent(event: ConversionEvent, params: EventParams = {}) {
     Object.entries(params).filter(([, value]) => value !== undefined)
   )
 
-  window.gtag('event', event, payload)
+  sendEvent(event, payload)
+
+  const canonicalEvent = canonicalAliases[event]
+  if (canonicalEvent) {
+    sendEvent(canonicalEvent, { ...payload, source_event: event })
+  }
 }
 
 export function trackCtaClick(label: string, location: string) {
