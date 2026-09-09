@@ -15,12 +15,12 @@ export default function Hero() {
             id="hero-titulo"
             className="text-4xl font-semibold leading-[1.1] tracking-tight text-ink-900 sm:text-5xl md:text-[3.5rem] text-balance"
           >
-            O sistema que conecta a operação da sua empresa
+            Emissor de NF-e e NFC-e para pequenas empresas
           </h1>
 
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-ink-600 md:text-xl">
-            Emita suas notas, controle estoque e caixa e simplifique a rotina da sua empresa
-            em um único sistema.
+            Emita notas fiscais, controle estoque e fluxo de caixa e use inteligência artificial
+            para apoiar sua rotina fiscal em um único sistema online.
           </p>
 
           <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">

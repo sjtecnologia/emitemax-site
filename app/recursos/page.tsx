@@ -1,4 +1,4 @@
-import { Check, Zap, Shield, BarChart, Clock, Smartphone, Cloud, HeadphonesIcon } from 'lucide-react'
+import { Check, Zap, BarChart, Clock, Package, Wallet, Sparkles, Users } from 'lucide-react'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import Link from 'next/link'
@@ -6,35 +6,35 @@ import Link from 'next/link'
 const recursos = [
   {
     icon: Zap,
-    titulo: 'Emissão Rápida',
-    descricao: 'Emita NFe e NFCe em segundos com nossa interface intuitiva e otimizada',
+    titulo: 'Emissão de NF-e e NFC-e',
+    descricao: 'Emita documentos fiscais de produtos em um sistema acessível pelo navegador',
     detalhes: [
       'Interface simplificada',
-      'Preenchimento automático de dados',
-      'Validação em tempo real',
-      'Envio automático à SEFAZ'
+      'Cadastro de clientes e produtos',
+      'Transmissão para a SEFAZ',
+      'Histórico de XML e DANFE'
     ]
   },
   {
-    icon: Shield,
-    titulo: 'Segurança Total',
-    descricao: 'Seus dados e certificados digitais protegidos com criptografia de ponta',
+    icon: Package,
+    titulo: 'Controle de estoque',
+    descricao: 'Acompanhe produtos, entradas, saídas e saldo',
     detalhes: [
-      'Criptografia SSL/TLS',
-      'Backup automático diário',
-      'Conformidade com LGPD',
-      'Certificado A1 seguro'
+      'Cadastro de produtos',
+      'Entradas e saídas',
+      'Saldo atual',
+      'Histórico de movimentações'
     ]
   },
   {
     icon: BarChart,
-    titulo: 'Relatórios Completos',
-    descricao: 'Acompanhe suas emissões com dashboards e relatórios detalhados',
+    titulo: 'Relatórios e histórico',
+    descricao: 'Consulte documentos e movimentações registradas por período',
     detalhes: [
       'Dashboard em tempo real',
-      'Relatórios personalizáveis',
-      'Exportação para Excel/PDF',
-      'Gráficos e estatísticas'
+      'Histórico de emissões',
+      'Movimentações de estoque',
+      'Registros do fluxo de caixa'
     ]
   },
   {
@@ -49,46 +49,47 @@ const recursos = [
     ]
   },
   {
-    icon: Smartphone,
-    titulo: 'Responsivo',
-    descricao: 'Funciona perfeitamente em desktop, tablet e smartphone',
+    icon: Wallet,
+    titulo: 'Fluxo de caixa',
+    descricao: 'Registre receitas e despesas e acompanhe o saldo',
     detalhes: [
-      'Design responsivo',
-      'Otimizado para mobile',
-      'Apps nativos em breve',
-      'Sincronização em tempo real'
+      'Entradas e saídas',
+      'Categorias financeiras',
+      'Consulta por período',
+      'Visão do saldo'
     ]
   },
   {
-    icon: Cloud,
-    titulo: 'Na Nuvem',
-    descricao: 'Toda infraestrutura gerenciada para você não se preocupar com nada',
+    icon: Users,
+    titulo: 'Multiempresa e multiusuário',
+    descricao: 'Administre CNPJs e acessos conforme os limites do plano',
     detalhes: [
-      'Infraestrutura AWS',
-      'Backup redundante',
-      'Alta disponibilidade',
-      'Escalabilidade automática'
+      'Mais de uma empresa',
+      'Acessos individuais',
+      'Perfis de permissão',
+      'Alternância entre empresas'
     ]
   },
   {
-    icon: HeadphonesIcon,
-    titulo: 'Suporte Especializado',
-    descricao: 'Equipe preparada para te ajudar sempre que precisar',
+    icon: Sparkles,
+    titulo: 'Apoio com inteligência artificial',
+    descricao: 'Sugestões fiscais e conteúdo comercial sujeitos à revisão',
     detalhes: [
-      'Suporte por email e chat',
-      'Base de conhecimento completa',
-      'Onboarding personalizado'
+      'Sugestão de NCM',
+      'Sugestão de CFOP',
+      'Assistente fiscal',
+      'Textos para anúncios e WhatsApp'
     ]
   },
   {
     icon: Check,
-    titulo: 'IA & Automação',
-    descricao: 'Inteligência artificial para facilitar sua rotina fiscal',
+    titulo: 'IBS e CBS',
+    descricao: 'Apoio ao cálculo dos novos tributos nas situações implementadas',
     detalhes: [
-      '🤖 Sugestão automática de NCM',
-      '💼 Cálculo IBS/CBS (CRT=3)',
-      'Preenchimento inteligente',
-      'Detecção de erros'
+      'Cálculo para CRT 3',
+      'Regras da LC 214/2025',
+      'Campos integrados à emissão',
+      'Revisão antes da transmissão'
     ]
   }
 ]
@@ -101,10 +102,10 @@ export default function Recursos() {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h1 className="text-5xl font-bold text-gray-900 mb-6">
-              Recursos Poderosos para Sua Empresa
+              Recursos do EmiteMax
             </h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Tudo que você precisa para emitir notas fiscais com agilidade, segurança e conformidade total
+              Emissão fiscal, estoque, fluxo de caixa e inteligência artificial para pequenas empresas.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 max-w-7xl mx-auto mb-16">

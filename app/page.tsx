@@ -11,7 +11,6 @@ import BrazilSection from '@/components/home/BrazilSection'
 import Differentials from '@/components/home/Differentials'
 import ProductDemo from '@/components/home/ProductDemo'
 import PricingPreview from '@/components/home/PricingPreview'
-import Testimonials from '@/components/home/Testimonials'
 import Audience from '@/components/home/Audience'
 import Faq from '@/components/home/Faq'
 import FinalCta from '@/components/home/FinalCta'
@@ -80,7 +79,6 @@ export default function Home() {
       <Differentials />
       <ProductDemo />
       <PricingPreview />
-      <Testimonials />
       <Audience />
       <Faq />
       <FinalCta />
