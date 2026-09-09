@@ -1,0 +1,51 @@
+name: Monitoramento SEO
+
+on:
+  workflow_dispatch:
+    inputs:
+      lookback_days:
+        description: Dias de desempenho para consultar
+        required: false
+        default: "28"
+  schedule:
+    - cron: "15 10 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    name: Auditoria técnica e desempenho orgânico
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SITE_URL: https://emitemax.com.br
+      SITEMAP_URL: https://emitemax.com.br/sitemap.xml
+      SEO_LOOKBACK_DAYS: ${{ inputs.lookback_days || '28' }}
+      GSC_PROPERTY: ${{ secrets.GSC_PROPERTY }}
+      GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+      BING_WEBMASTER_API_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
+
+    steps:
+      - name: Baixar código
+        uses: actions/checkout@v4
+
+      - name: Usar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Gerar relatório
+        run: node scripts/seo-performance-report.cjs
+
+      - name: Publicar resumo
+        if: always()
+        run: cat reports/seo-performance.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Guardar relatórios
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: seo-performance-${{ github.run_number }}
+          path: reports/
+          retention-days: 90
