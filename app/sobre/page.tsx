@@ -1,7 +1,7 @@
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd'
-import { Users, Award, Code, TrendingUp, Shield, Zap, HeartHandshake, Target } from 'lucide-react'
+import { CalendarDays, Award, Code, TrendingUp, Shield, Zap, HeartHandshake, Target } from 'lucide-react'
 
 import type { Metadata } from 'next'
 
@@ -108,9 +108,9 @@ export default function Sobre() {
                 <div className="text-gray-700 font-medium">Anos em Desenvolvimento</div>
               </div>
               <div className="bg-green-50 rounded-xl p-6 text-center">
-                <Users className="w-12 h-12 text-green-600 mx-auto mb-3" />
-                <div className="text-3xl font-bold text-green-600 mb-2">1000+</div>
-                <div className="text-gray-700 font-medium">Empresas Atendidas</div>
+                <CalendarDays className="w-12 h-12 text-green-600 mx-auto mb-3" />
+                <div className="text-3xl font-bold text-green-600 mb-2">2026</div>
+                <div className="text-gray-700 font-medium">Ano de lançamento do EmiteMax</div>
               </div>
               <div className="bg-orange-50 rounded-xl p-6 text-center">
                 <TrendingUp className="w-12 h-12 text-orange-600 mx-auto mb-3" />
@@ -152,10 +152,10 @@ export default function Sobre() {
               <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
                 <Shield className="w-6 h-6 text-purple-600" />
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-3">100% Seguro</h3>
+              <h3 className="text-xl font-bold text-gray-900 mb-3">Proteção de dados</h3>
               <p className="text-gray-600 leading-relaxed">
-                Criptografia de ponta a ponta, certificados digitais protegidos e 
-                conformidade total com a LGPD. Seus dados estão seguros conosco.
+                Conexões protegidas, controle de acesso e cuidados específicos no tratamento
+                de dados e certificados digitais.
               </p>
             </div>
 
@@ -190,8 +190,8 @@ export default function Sobre() {
                 <div>
                   <h4 className="font-semibold text-gray-900 mb-1">Sugestão NCM por IA</h4>
                   <p className="text-gray-600 text-sm">
-                    Inteligência Artificial treinada para sugerir automaticamente o código NCM 
-                    correto para seus produtos
+                    A inteligência artificial analisa a descrição do produto e sugere um código
+                    NCM provável para revisão do usuário
                   </p>
                 </div>
               </div>
@@ -340,8 +340,8 @@ export default function Sobre() {
             </div>
 
             <div className="bg-white/10 backdrop-blur rounded-xl p-6 text-center">
-              <div className="text-4xl font-bold mb-2">100%</div>
-              <div className="text-blue-100">Conformidade com legislação fiscal brasileira</div>
+              <div className="text-4xl font-bold mb-2">A1/A3</div>
+              <div className="text-blue-100">Compatibilidade com certificados digitais</div>
             </div>
           </div>
         </div>
@@ -354,8 +354,8 @@ export default function Sobre() {
             Pronto para Começar?
           </h2>
           <p className="text-xl text-gray-600 mb-8">
-            Junte-se a milhares de empresas que já confiam no EmiteMax para 
-            emissão de suas notas fiscais eletrônicas.
+            Conheça o EmiteMax e avalie durante 7 dias se a plataforma atende à rotina
+            fiscal e operacional da sua empresa.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a

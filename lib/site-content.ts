@@ -66,6 +66,8 @@ export const footerNav = {
       { label: 'Inteligência artificial', href: '/#ia' },
       { label: 'Recursos', href: '/recursos' },
       { label: 'Planos', href: '/precos' },
+      { label: 'Emissor de NF-e', href: '/emissor-nfe' },
+      { label: 'Emissor de NFC-e', href: '/emissor-nfce' },
     ],
   },
   empresa: {
@@ -73,6 +75,13 @@ export const footerNav = {
     links: [
       { label: 'Sobre', href: '/sobre' },
       { label: 'Contato', href: '/contato' },
+    ],
+  },
+  solucoes: {
+    title: 'Soluções',
+    links: [
+      { label: 'Emissor para MEI', href: '/emissor-nota-fiscal-mei' },
+      { label: 'Sistema para varejo', href: '/sistema-para-comercio-varejista' },
     ],
   },
   suporte: {

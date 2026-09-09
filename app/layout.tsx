@@ -72,7 +72,7 @@ export default function RootLayout({
         name: 'EmiteMax',
         url: 'https://emitemax.com.br/',
         description:
-          'Sistema completo para emissão de Notas Fiscais Eletrônicas com Inteligência Artificial. Especializado em NFe e NFCe, com sugestão automática de NCM e conformidade total com a legislação fiscal brasileira.',
+          'Sistema online para emissão de NF-e e NFC-e, controle de estoque e fluxo de caixa, voltado a pequenas empresas, MEI e comércio varejista.',
         logo: {
           '@type': 'ImageObject',
           url: 'https://emitemax.com.br/emitemax-logo.png',
@@ -102,14 +102,6 @@ export default function RootLayout({
           '@id': 'https://emitemax.com.br/#organization',
         },
         inLanguage: 'pt-BR',
-        potentialAction: {
-          '@type': 'SearchAction',
-          target: {
-            '@type': 'EntryPoint',
-            urlTemplate: 'https://emitemax.com.br/?q={search_term_string}',
-          },
-          'query-input': 'required name=search_term_string',
-        },
       },
       {
         '@type': 'SoftwareApplication',
@@ -120,7 +112,7 @@ export default function RootLayout({
         operatingSystem: 'Web',
         url: 'https://emitemax.com.br/',
         description:
-          'Sistema completo para emissão de Notas Fiscais Eletrônicas (NFe e NFCe) com sugestão automática de NCM usando Inteligência Artificial. Conformidade total com a legislação fiscal brasileira, incluindo IBS e CBS (LC 214/2025).',
+          'Sistema online para emissão de NF-e e NFC-e com estoque, fluxo de caixa e sugestões de NCM e CFOP para revisão do usuário.',
         publisher: {
           '@id': 'https://emitemax.com.br/#organization',
         },
@@ -147,60 +139,6 @@ export default function RootLayout({
           url: 'https://emitemax.com.br/precos/',
           availability: 'https://schema.org/InStock',
         },
-      },
-      {
-        '@type': 'FAQPage',
-        '@id': 'https://emitemax.com.br/#faq',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            name: 'O que é o EmiteMax?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'EmiteMax é um sistema completo para emissão de Notas Fiscais Eletrônicas (NFe e NFCe) com Inteligência Artificial que sugere automaticamente o código NCM correto para seus produtos, economizando tempo e evitando erros fiscais.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Quais tipos de notas fiscais o EmiteMax emite?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'O EmiteMax emite NFe (Nota Fiscal Eletrônica, modelo 55) e NFCe (Nota Fiscal de Consumidor Eletrônica, modelo 65), com suporte completo para certificados digitais A1 e A3.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'O EmiteMax está em conformidade com a reforma tributária?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Sim. O EmiteMax está totalmente atualizado com a Lei Complementar 214/2025, incluindo o cálculo automático dos novos tributos IBS (Imposto sobre Bens e Serviços) e CBS (Contribuição sobre Bens e Serviços) para empresas do CRT 3.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Qual é o preço do EmiteMax?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Os planos do EmiteMax começam em R$ 60/mês (Pacote Básico com 50 NFe/mês) e vão até R$ 300/mês (Pacote Ilimitado com NFe ilimitadas e 10+ usuários). Todos os planos incluem 7 dias grátis, sem fidelidade.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'O EmiteMax tem integração com ERP?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Sim. O EmiteMax disponibiliza uma API completa para integração com qualquer ERP ou sistema de gestão empresarial.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Como funciona a sugestão de NCM por IA?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'A Inteligência Artificial do EmiteMax foi treinada com a tabela NCM completa e sugere automaticamente o código correto ao cadastrar produtos, reduzindo erros de classificação fiscal e economizando tempo.',
-            },
-          },
-        ],
       },
     ],
   }

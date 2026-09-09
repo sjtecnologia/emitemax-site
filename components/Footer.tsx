@@ -6,6 +6,7 @@ export default function Footer() {
   const year = new Date().getFullYear()
   const columns = [
     footerNav.produto,
+    footerNav.solucoes,
     footerNav.empresa,
     footerNav.suporte,
     footerNav.legal,
@@ -14,7 +15,7 @@ export default function Footer() {
   return (
     <footer className="bg-ink-900 text-white py-12 md:py-16" role="contentinfo">
       <div className="container mx-auto px-4 max-w-6xl">
-        <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-5 mb-10">
+        <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-6 mb-10">
           <div className="lg:col-span-1">
             <h3 className="text-xl font-bold mb-3">{site.name}</h3>
             <p className="text-ink-400 text-sm leading-relaxed">

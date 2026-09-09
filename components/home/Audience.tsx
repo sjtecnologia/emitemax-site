@@ -1,12 +1,12 @@
 import { Section, SectionHeading } from '@/components/ui/Section'
 
 const audiences = [
-  { title: 'Comércio e varejo', text: 'Emite NFC-e no balcão e precisa acompanhar o que sai do estoque.' },
-  { title: 'Lojas em marketplaces', text: 'Vende em Mercado Livre ou Shopee e precisa preparar anúncios.' },
-  { title: 'Distribuição e atacado', text: 'Emite NF-e com frequência e movimenta volume de produtos.' },
-  { title: 'Pequenas indústrias', text: 'Depende de classificação fiscal correta e controle de entradas e saídas.' },
-  { title: 'Contadores', text: 'Acompanha as emissões dos clientes com acesso multiempresa.' },
-  { title: 'Grupos com mais de um CNPJ', text: 'Administra várias empresas sem trocar de sistema.' },
+  { title: 'Pequenas empresas', text: 'Reúnem emissão fiscal, estoque, caixa e clientes em uma única plataforma.' },
+  { title: 'MEI', text: 'Precisam organizar a operação e emitir os documentos fiscais adequados à atividade.' },
+  { title: 'Comércio varejista', text: 'Emite NFC-e no balcão e acompanha as movimentações de produtos e caixa.' },
+  { title: 'Lojas em marketplaces', text: 'Vendem em Mercado Livre ou Shopee e usam IA para preparar anúncios.' },
+  { title: 'Distribuição e atacado', text: 'Emitem NF-e com frequência e movimentam maior volume de produtos.' },
+  { title: 'Empresas com mais de um CNPJ', text: 'Administram empresas e usuários sem trocar de sistema.' },
 ]
 
 export default function Audience() {
@@ -15,7 +15,7 @@ export default function Audience() {
       <SectionHeading
         id="para-quem-titulo"
         title="Para quem é o EmiteMax"
-        description="Empresas que emitem documentos fiscais e querem manter a operação organizada no mesmo lugar."
+        description="Uma solução fiscal e de gestão voltada a pequenos negócios que precisam reduzir retrabalho."
       />
 
       <dl className="mt-14 grid gap-x-12 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">
