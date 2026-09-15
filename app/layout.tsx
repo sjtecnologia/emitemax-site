@@ -3,6 +3,7 @@ import { Inter } from 'next/font/google'
 import './globals.css'
 import WhatsAppButton from '@/components/WhatsAppButton'
 import GoogleAnalytics from '@/components/GoogleAnalytics'
+import Metricool from '@/components/Metricool'
 
 const inter = Inter({ subsets: ['latin'], display: 'swap', preload: true })
 
@@ -153,6 +154,7 @@ export default function RootLayout({
       </head>
       <body className={inter.className}>
         <GoogleAnalytics ga_id="G-7MSTWYD4BS" />
+        <Metricool />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
